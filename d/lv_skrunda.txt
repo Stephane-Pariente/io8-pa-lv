@@ -1,0 +1,5 @@
+@lv_skrunda|56.5|21.8|lv|Skrunda
+Jumis|mo|||Raiņa iela 10A|LV-3326||1c8|1oa|o
+Ventas|mh||||LV-3326||1fp|1qw|o
+Viesu nams Gāznieki|mh||||||wy|1fe|o
+Hôtel (nom non renseigné)|h|||Pils iela 2|LV-3326||1bf|1q3|mo

@@ -1,0 +1,5 @@
+@lv_spogi|55.9|26.6|lv|Špoģi
+Priedes|mh|||Skolas iela 13B|LV-5481||1c0|12z|o
+Hôtel (nom non renseigné)|h||||LV-5481||15h|zk|mo
+Motel (nom non renseigné)|mo|||Šosejas iela 18|LV-5481||1al|10e|mo
+Virogna|ch||||||1ip|17i|mo

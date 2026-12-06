@@ -1,0 +1,4 @@
+@lv_biksti|56.5|22.6|lv|Biksti
+Smukas|mh||||LV-3871||1ro|1j3|o
+Viesu māja "Dzirnaviņas"|mo||||LV-3713||19p|2uy|o
+Hôtel (nom non renseigné)|h||||LV-3713||19i|2u4|mo

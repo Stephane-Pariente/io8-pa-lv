@@ -1,0 +1,6 @@
+@lv_klidzina|56.5|24.8|lv|Klidziņa
+Klidziņa|h||||LV-5125||ys|27l|o
+Smiltēni|mh||||LV-5022||18l|zv|o
+Wild Duck|mh||||LV-5033||sf|1p1|o
+Atpūtas bāze "Vitkopi"|ch||||LV-5033||sf|y5|mo
+Seven Mirrors|ch||||||ya|25b|mo

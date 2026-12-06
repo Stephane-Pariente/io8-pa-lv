@@ -1,0 +1,4 @@
+@lv_lapmezciems|56.9|23.4|lv|Lapmežciems
+Serenity Coast|mh||1||LV-3118||w1|st|o
+Pie Putniem|mh|||Niedru iela 12|LV-3118||vq|s2|o
+Searooms|mh||||LV-3118||u4|vc|o

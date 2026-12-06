@@ -1,0 +1,6 @@
+@lv_dobelnieki|56.7|24.3|lv|Dobelnieki
+Dobelnieku pirts|mh||||LV-5015||1hw|1jd|o
+Kaķumuiža|mh||||LV-5052||17i|1n1|o
+Pierīgas pirtis|mh|||Laukmalas iela 1A|LV-5015||1ge|1om|o
+Ārpus laika|mh||||||1gt|1kj|o
+Maison d'hôtes (nom non renseigné)|mh||||LV-5015||1gt|1kh|mo

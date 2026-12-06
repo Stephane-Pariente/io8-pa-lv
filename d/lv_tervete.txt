@@ -1,0 +1,6 @@
+@lv_tervete|56.3|23.2|lv|Tērvete
+LVM dabas parka glempings|mh||14||||1i8|1l2|o
+Viesnīca Zoltners|h||9||LV-3730||1iw|ti|o
+Pūteļkrogs|mh||||LV-3011||1ik|1vh|o
+Sprīdīši|mh||||LV-3730||1ey|1d2|o
+Maison d'hôtes (nom non renseigné)|mh||||||1i7|1ki|mo

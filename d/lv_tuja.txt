@@ -1,0 +1,10 @@
+@lv_tuja|57.3|24.2|lv|Tūja
+Karle külalistemaja|mh||7||LV-4033||2hb|1gk|o
+Jūras Bura|mh|||Jūras iela 41|LV-4022||1et|1f3|o
+Miera maja|h||||||1a1|1jr|o
+Vecmuiža|h||||LV-4022||1no|1ty|o
+Villa Ķurmrags|mh||||LV-4022||1w1|1a1|o
+1|ch||||||1gp|1f6|mo
+2|ch||||||1go|1f6|mo
+Chalet (nom non renseigné)|ch||||||1gu|1eo|mo
+Meleku līcis|ch||||LV-4033||2f0|1gn|mo

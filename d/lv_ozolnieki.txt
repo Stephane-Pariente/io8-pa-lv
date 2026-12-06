@@ -1,0 +1,5 @@
+@lv_ozolnieki|56.5|23.5|lv|Ozolnieki
+Agate Hotel|h|||Skolas iela 16|LV-3018||1hl|27k|o
+Gošivs|mh||||||1v1|1fz|o
+LLKC Hostel|ah|||Rīgas iela 34|LV-3018||1g9|29e|o
+Hôtel (nom non renseigné)|h|||Stadiona iela 5|LV-3018||1h1|28d|mo

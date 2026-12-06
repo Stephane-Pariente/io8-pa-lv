@@ -1,0 +1,5 @@
+@lv_koknese|56.4|25.3|lv|Koknese
+Astarte|mo|||1905. gada iela 14A|LV-5113||1w8|11r|o
+Appartement touristique (nom non renseigné)|ap||||||1v9|tt|mo
+Maison d'hôtes (nom non renseigné)|mh||||LV-5129||1iu|1ix|mo
+Rancho Randevu|ch||||LV-5113||1ve|tj|mo

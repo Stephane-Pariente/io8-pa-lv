@@ -1,0 +1,10 @@
+@lv_pavilosta|56.7|21.0|lv|Pāvilosta
+Otto Hotel & Sun|h||24|Dzintaru iela 7|LV-3466||1gi|1ck|o
+Āķagals|h||8|Dzintaru iela 3|LV-3466||1gl|1c4|o
+Amber Vip|h|||Tirgus iela 11A|LV-3466||1he|1e7|o
+Butterfly house|ah|||Sakas iela 7|LV-3466||1bx|1nj|o
+Kemping Levlejas|mh||||LV-3466||15b|1mc|o
+The Lighthouse|mh||||||1f6|1av|o
+Vēju paradīze|h|||Smilšu iela 14|LV-3466||1h1|1fs|o
+Zvilnis|mh|||Smilšu iela 17|LV-3466||1h3|1fx|o
+Peldmāja|ch||||||1g4|1d0|mo

@@ -1,0 +1,9 @@
+@lv_saulkrasti|57.1|24.2|lv|Saulkrasti
+Jauneglītes|mh||||||1rj|1vd|o
+Minhauzena Unda|h|||Ainažu iela 74|LV-2161||1h7|1no|o
+Pie Maijas|mo|||Murjāņu iela 3|LV-2160||17q|1ng|o
+Pine Resort|h|||Rīgas iela 28|LV-2160||12h|1j3|o
+Saulrieti|h|||Raiņa iela 11|LV-2160||191|1me|o
+Terēza|mh|||Akācijas iela 1A|LV-2160||1f4|1nv|o
+Villa Gaida|mh|||Rīgas iela 32A|LV-2160||12r|1jd|o
+Jūras priede|ch|||Upes iela 56|LV-2161||1p0|1lo|mo

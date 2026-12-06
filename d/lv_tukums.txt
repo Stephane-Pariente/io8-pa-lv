@@ -1,0 +1,5 @@
+@lv_tukums|56.8|22.9|lv|Tukums
+Jaunmoku pils|h|3|||LV-3139||1eg|16u|o
+Sveikuļi|mo||||LV-3139||1i3|1ts|o
+Tukums|h|||Pils iela 9|LV-3101||19v|1zw|o
+Motel (nom non renseigné)|mo||||LV-3139||1i3|1ts|mo

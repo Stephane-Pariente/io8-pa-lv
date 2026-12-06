@@ -1,0 +1,10 @@
+@lv_valka|57.5|25.6|lv|Valka
+Ezernieki|mh||6||LV-4701||2az|2zc|o
+Guest house Reichel|mh||5|Semināra iela 20|LV-4701||23x|38s|o
+Ausmas|mh||||LV-4711||2tv|17y|o
+Bergervilla|mh||||LV-4733||zt|3cg|o
+Latvian Red Cross|ah|||Semināra iela 23|LV-4701||23u|38q|o
+Otra elpa|mh|||Zvaigžņu iela 12|LV-4701||24b|39e|o
+Piiri Hostel|ah|||Rūjienas iela 31|LV-4701||28p|3bk|o
+Viesu nams “Jumis”|mh|||Rīgas iela 12A|LV-4701||24x|39e|o
+Youth hostel|ah|||Semināra iela 21|LV-4701||23u|38v|o

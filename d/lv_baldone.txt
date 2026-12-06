@@ -1,0 +1,4 @@
+@lv_baldone|56.6|24.2|lv|Baldone
+Baldone|ah|||Iecavas iela 6|LV-2125||137|1gn|o
+Baldones draugu pirts|mh|||Ķeguma prospekts 28|LV-2125||13c|1q1|o
+Mežkalni|mh||||||1dk|1ki|o

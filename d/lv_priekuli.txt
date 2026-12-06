@@ -1,0 +1,4 @@
+@lv_priekuli|57.1|25.2|lv|Priekuļi
+Kalauzu dzirnavas|mh||||LV-4136||1b3|1bb|o
+Kunči|mh||||LV-4126||1mi|1oh|o
+Tigra|h|||Veidenbauma iela 2|LV-4126||1mz|18b|o

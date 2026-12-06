@@ -1,0 +1,10 @@
+@lv_madona|56.6|25.9|lv|Madona
+Jaunsīļi|mh||||LV-4825||1bn|3ab|o
+Jānis|mh|||Valmieras iela 1|LV-4801||1yw|2h6|o
+Lielie Kupri|mh||||LV-4846||2nv|1ik|o
+Madona|h|||Saieta laukums 10|LV-4801||1yh|2gs|o
+Rudzons|h|||Saules iela 15|LV-4801||1y1|2h2|o
+Smeceres krogs|h||||LV-4852||1p9|1wz|o
+Chalet (nom non renseigné)|ch||||||1ut|28b|mo
+Chalet (nom non renseigné)|ch||||||309|35e|mo
+Hôtel (nom non renseigné)|h||||LV-4852||1f7|1gd|mo

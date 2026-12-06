@@ -1,0 +1,7 @@
+@lv_gulbene|57.0|26.4|lv|Gulbene
+Baltā Pils|h|||Brīvības iela 18|LV-4401||193|2s0|o
+Mežasētas|mh||||LV-4429||18g|258|o
+Ozoldruvas|mh||||LV-4428||1ee|1il|o
+Upatnieki|mh||||LV-4429||11s|2fc|o
+Āres|mh||||LV-4429||10w|2bt|o
+Gundegas|ch||||||1yc|wu|mo

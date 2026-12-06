@@ -1,0 +1,9 @@
+@lv_kandava|56.8|22.6|lv|Kandava
+Cyclists' Guest House|mh||2||LV-3124||1xs|2tx|o
+Jaunkrastmali|mh||||LV-3120||1w2|1dk|o
+Kandava|h|||Sabiles iela 3|LV-3120||1tj|1cz|o
+Kukšu Muiža|h||||LV-3128||1db|1zq|o
+Meļķerti|mh||||LV-3120||243|1ar|o
+Rezidence Kurzeme|mh||||LV-3291||2s6|1cz|o
+Sumbrs|mo||||LV-3124||209|1vp|o
+Maison d'hôtes (nom non renseigné)|mh||||LV-3128||171|287|mo

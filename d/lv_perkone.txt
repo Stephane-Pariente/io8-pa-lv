@@ -1,0 +1,4 @@
+@lv_perkone|56.3|20.8|lv|Pērkone
+Hôtel (nom non renseigné)|h||6||LV-3473||11b|1kw|mo
+Chalet (nom non renseigné)|ch||||||118|1kn|mo
+Hôtel (nom non renseigné)|h||||LV-3473||yk|1j7|mo

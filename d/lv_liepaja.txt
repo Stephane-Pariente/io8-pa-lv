@@ -1,0 +1,25 @@
+@lv_liepaja|56.3|20.8|lv|Liepāja
+Hotel Linda|h||15|Bernātu iela 11|LV-3401||1jr|1ml|o
+Amrita|h|4||Rīgas iela 7/9|LV-3401||1nk|1ng|o
+Art Hotel Roma Liepaja|h|||Zivju iela 3|LV-3401||1ll|1n2|o
+Boutique Hotel Roze|h|||Rožu iela 37|LV-3401||1kl|1j9|o
+Brīze|ah|||Oskara Kalpaka iela 68/70|LV-3405||1sj|1kg|o
+Ezera Māja|mh|||Ezera iela 39|LV-3401||1jx|1mc|o
+Fontaine Hotel|h|||Jūras iela 24|LV-3401||1ms|1m1|o
+Hotel Liepāja|h||||||1qx|1tk|o
+Jugend|h|||Toma iela 46|LV-3401||1l2|1ke|o
+Kolumbs|h|||Kuršu iela 32|LV-3401||1k0|1lm|o
+Libava|h|||Vecā ostmala 29|LV-3401||1mz|1o1|o
+Liepāja|h|||Krišjāņa Barona iela 14|LV-3401||1kv|1j5|o
+Liepājas Valsts tehnikuma dienesta viesnīca|ah|||Ventspils iela 51A|LV-3405||1tj|1r7|o
+Līva|h|3||Lielā iela 11|LV-3401||1m3|1n0|o
+MORE Hotel|h|||Palmu iela 5|LV-3401||1ks|1nf|o
+Maestro Design Hotel|h|||Jūras iela 22|LV-3401||1mt|1m4|o
+Promenade Hotel|h|||Vecā ostmala 40|LV-3401||1n0|1mt|o
+Pērlīte|ah|||Hika iela 3|LV-3401||1m6|1it|o
+Robržu nams|h|||Robežu iela 7|LV-3401||1j3|1l0|o
+Rozes|h|||Krišjāņa Barona iela 19|LV-3401||1kr|1j5|o
+Sport Hotel|h|||Dzērves iela 9|LV-3411||1hz|1ph|o
+Travellers hostel|ah|||Republikas iela 27|LV-3401||1ls|1jq|o
+Vilhelmine|h|||Krišjāņa Valdemāra iela 9|LV-3401||1ln|1lj|o
+Old Center Apartment|ap||1|Friča Brīvzemnieka iela 12|LV-3401||1mx|1lp|mo

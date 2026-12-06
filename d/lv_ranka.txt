@@ -1,0 +1,4 @@
+@lv_ranka|57.1|26.0|lv|Ranka
+Saliņmuižas namiņš|mh||2||LV-4416||13q|1v3|o
+Mežvidi|mh||||LV-4412||18j|329|o
+Hôtel (nom non renseigné)|h||||LV-4416||tr|1g4|mo

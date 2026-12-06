@@ -1,0 +1,5 @@
+@lv_salacgriva|57.5|24.2|lv|Salacgrīva
+Kapteiņu osta|mh|||Pērnavas iela 53|LV-4033||27z|15a|o
+Kapteiņu osta|h|||Pērnavas iela 49A|LV-4033||27m|15z|o
+Rakari|mo||||LV-4033||1fw|1ai|o
+Motel (nom non renseigné)|mo|||Pērnavas iela 58|LV-4033||28k|172|mo

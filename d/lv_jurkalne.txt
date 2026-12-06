@@ -1,0 +1,8 @@
+@lv_jurkalne|56.8|21.2|lv|Jūrkalne
+Meža Spa|mh||||LV-3626||1zt|1wa|o
+Pilsberģu krogs|h||||LV-3626||1ln|1fi|o
+Zaķu krogs|mh||||LV-3626||1sq|1ns|o
+Zītari|mh||||||1j5|1cf|o
+Mēness|ap||||||200|1w1|mo
+Saule|ap||||LV-3626||1zs|1w1|mo
+Čiekurs|ap||||||1zn|1w2|mo

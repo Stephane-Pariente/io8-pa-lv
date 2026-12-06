@@ -1,0 +1,29 @@
+@lv_sigulda|57.0|24.6|lv|Sigulda
+Good Stay Segevold|h|4|43|Mālpils iela 4B|LV-2150||13x|1zg|o
+Sigulda|h|3|43|Pils iela 6|LV-2150||176|1y7|o
+Aparjods|h|3|30|Ventas iela 1B|LV-2150||13c|1vx|o
+Pils|h|3|13|Pils iela 4B|LV-2150||16x|1yd|o
+Hotel Kaupo|h||10||LV-2150||138|1v1|o
+Villa Alberta|mh||10|Līvkalna iela 10A|LV-2150||1a5|20y|o
+Parks|mh||6|Atbrīvotāju iela 1|LV-2150||178|1zu|o
+MyHostel Voyage|ah||5||LV-2150||136|1v0|o
+Brūveri|mh||||LV-2150||176|1p3|o
+Bucefāls|mh||||||16r|2ba|o
+Bēršas|mh||||LV-2150||1ew|20t|o
+Kaba|ah|||Puķu iela 2|LV-2150||12x|1oi|o
+Kaķis|h|||Pils iela 8A|LV-2150||17g|1xy|o
+Kaķu māja|ah|||Raiņa iela 5A|LV-2150||18b|1y1|o
+Kaķu māja|h|||Pils iela 8|LV-2150||17f|1xt|o
+Kaķītis|h|||Kalna iela 4|LV-2150||13s|1rp|o
+Krimuldas pils|h|||Mednieku iela 3|LV-2150||1ak|1ru|o
+Krusttēvu māja|mh|||Jura Ozola iela 12|LV-2150||16n|240|o
+Livonija|mh|||Pulkveža Brieža iela 55|LV-2150||15k|202|o
+Mazais Līvkalns|mh|||Līvkalna iela 6|LV-2150||19b|1zu|o
+Prieka pietura|mh|||Stacijas iela 6|LV-2150||15v|1w5|o
+Prieka pietura|mh|||Šveices iela 23B|LV-2150||16p|1wg|o
+Villa Vanilla|h|||Lāčplēša iela 14|LV-2150||18k|1x7|o
+Četri gadalaiki|mh||||LV-2145||1n9|1it|o
+Appartement touristique (nom non renseigné)|ap||||||13s|1es|mo
+Maison d'hôtes (nom non renseigné)|mh||||LV-2150||1dh|21z|mo
+Mednieku namiņš|ch||||LV-2150||18z|1qo|mo
+Pilskalni|ch||||||1at|22j|mo

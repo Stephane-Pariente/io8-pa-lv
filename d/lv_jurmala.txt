@@ -1,0 +1,52 @@
+@lv_jurmala|56.8|23.3|lv|Jūrmala
+Kūrorta rehabilitācijas centrs "Jaunķemeri"|h||203|Kolkas iela 20|LV-2012||1b1|21b|o
+Dzintars|h||35|Edinburgas prospekts 15|LV-2015||1c9|408|o
+Beltes|mh||4||||16s|2lj|o
+Airava|mh|||Jomas iela 42 k-3|LV-2015||1bu|3up|o
+Alba|h|||Dārzu iela 9 k-1|LV-2008||195|39d|o
+Amber Sea Hotel|h|4||Dzintaru prospekts 68|LV-2015||1eg|44p|o
+Apartments Livia|mh|||Smilšu iela 10|LV-2015||1cd|3v3|o
+Baltic Beach Hotel|h|5|||||1cs|3tz|o
+Concordia|h|||Konkordijas iela 64|LV-2015||1a8|3y5|o
+Daina|h|3|||||18z|35q|o
+Dzintari Park Hostel|ah|||Piestātnes iela 14 k-4|LV-2015||1dd|41y|o
+Dzintarkrasts|h|||Zvīņu iela 2|LV-2012||1bn|24e|o
+Eiropa|h|||Jūras iela 56|LV-2015||1d3|3xf|o
+Elīna|h|||Lienes iela 43 k-2|LV-2015||1bw|3xm|o
+Guest House Melon|mh|||Raudas iela 3|LV-2016||196|2fr|o
+Hapi|mh|||Raiņa iela 101|LV-2016||18u|2e6|o
+Hasc Hostel|ah|||Lienes iela 16/18|LV-2015||1bj|3ws|o
+Hotel Jūrmala SPA|h|4||Jomas iela 47/49|LV-2015||1ce|3vt|o
+Hotel Villa Joma|h|||Jomas iela 90|LV-2015||1cj|3y6|o
+Katrin|h|||Meža prospekts 32|LV-2010||1et|4ac|o
+Kurši|h|||Ceriņu iela 22|LV-2015||1ah|3lu|o
+Lielupe|h|3||Bulduru prospekts 64/68|LV-2010||1ff|4bq|o
+LightHouse|h|||Gulbenes iela 1A|LV-2015||1e8|417|o
+Los Bomberos|h|||Meža prospekts 42A|LV-2010||1f4|4bs|o
+Majori Guesthouse|mh|||Omnibusa iela 13|LV-2015||1cf|3ue|o
+Melnais Stārķis|mo|||Kolkas iela 12|LV-2012||1cm|1yi|o
+NRC "Vaivari"|h|2||Asaru prospekts 61|LV-2008||188|2u9|o
+New Boutique Hotel|h|||Jaunā iela 12|LV-2015||1cj|3wb|o
+Parus|h|||Smilšu iela 2|LV-2015||1cn|3v4|o
+Pegasa pils|h|||Jūras iela 60|LV-2015||1d6|3y1|o
+Pine Cube|mh|||Dzintaru prospekts 50|LV-2015||1e0|42s|o
+Rockin' Papas Hotel|h|||Bulduru prospekts 30|LV-2010||1ez|48m|o
+SIVA hotel|h|||Dubultu prospekts 59|LV-2015||1ac|3i8|o
+SIVA hotel|h|||Dubultu prospekts 71|LV-2015||1a5|3gk|o
+Sanatorija "Belorusija"|h|||Bulduru prospekts 4/8|LV-2010||1eh|469|o
+Staburags, Holiday home|mh|||Staburaga iela 5|LV-2011||16u|2jp|o
+Sunset Hotel|h|||Pilsoņu iela 9|LV-2015||1cj|3vq|o
+The Home|h|||Dzintaru prospekts 32|LV-2015||1dm|412|o
+Valensija Hotell|h|||Lienes iela 36|LV-2015||1bv|3yb|o
+Vila Joma|h|||Jomas iela 90|LV-2015||1cj|3y5|o
+Ķemeri|h|||Tukuma iela 2|LV-2012||12q|1ft|o
+Cozy Riverside Cottage|ap||1|Rītupes iela 15A|LV-2011||11r|2xt|mo
+Appartement touristique (nom non renseigné)|ap|||Poruka prospekts 61 k-4|LV-2008||19f|3fq|mo
+Appartment Jurmala|ap|||Jasmīnu iela 10|LV-2010||1du|4ar|mo
+Hôtel (nom non renseigné)|h|||Jomas iela 64A k-3|LV-2015||1c7|3wc|mo
+Hôtel (nom non renseigné)|h|||Smilšu iela 11|LV-2015||1c9|3vb|mo
+Hôtel (nom non renseigné)|h|||Lienes iela 36|LV-2015||1bv|3yb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rīgas iela 36|LV-2015||1b0|3yi|mo
+Motel (nom non renseigné)|mo|||Druvu iela 21|LV-2008||15o|3hg|mo
+Olivia|ap|||Dzintaru prospekts 4|LV-2015||1d4|3yl|mo
+Sunrise Apartments|ap|||Lienes iela 12 k-1|LV-2015||1bj|3w9|mo

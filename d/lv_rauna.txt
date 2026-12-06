@@ -1,0 +1,6 @@
+@lv_rauna|57.1|25.4|lv|Rauna
+Naktsmītnes Raunas centrā|h||2|Cēsu iela 2|LV-4131||1sc|1m3|o
+Hostelis Nr.2|ah|||Rīgas iela 2|LV-4131||1s6|1m4|o
+Jaun-Ieviņas|mh||||||1dl|1ll|o
+Kalna Spāriņi|mh||||LV-4126||1t6|zz|o
+Lubūži|mh||||LV-4131||1ed|2ej|o

@@ -1,0 +1,7 @@
+@lv_jekabpils|56.3|25.7|lv|Jēkabpils
+Ceļinieks|h|||Rīgas iela 33|LV-5202||1ij|1kh|o
+Daugavkrasti|h|||Mežrūpnieku iela 2|LV-5201||1io|1hq|o
+Hercogs Jēkabs|h|||Brīvības iela 184|LV-5201||1jf|19a|o
+Luiize|h|||Brīvības iela 190|LV-5201||1jh|196|o
+Vārpa|h|||Andreja Pormaļa iela 106|LV-5201||1j0|13c|o
+Atpūtas komplekss "Radži"|ap|||Zīriņu iela 5B|LV-5201||1dp|13v|mo

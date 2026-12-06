@@ -1,0 +1,5 @@
+@lv_limbazi|57.4|24.6|lv|Limbaži
+Lielezers|mh|||Lielezera iela 6|LV-4001||sv|uw|o
+Sportistu viesnīca|h|||Sporta iela 3|LV-4001||tw|u7|o
+Ķipēni|mh||||LV-4061||1hm|1t7|o
+Auberge de jeunesse (nom non renseigné)|ah|||Lielezera iela 33|LV-4001||se|t5|mo

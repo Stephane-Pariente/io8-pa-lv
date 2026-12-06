@@ -1,0 +1,21 @@
+@lv_valmiera|57.4|25.2|lv|Valmiera
+Sports Hotel|h||40|Vaidavas iela 15|LV-4201||zg|1gw|o
+Stadium Hotel|h||30|Jāņa Daliņa iela 2|LV-4201||132|1ul|o
+Wolmar|h||30|Tērbatas iela 16A|LV-4202||13u|1s3|o
+Valmieras tehnikuma studentu viesnīca|h||8|Vadu iela 3|LV-4201||zh|1wg|o
+Hotel O.K.|h||7|Cempu iela 8B|LV-4201||xm|1xw|o
+Villa Buta|mh||2|Baltā iela 6|LV-4201||13q|1xo|o
+Daliņu SPA|h|||Jāņa Daliņa iela 2|LV-4201||12y|1ud|o
+Lucas muiža|mh|||Lucas iela 2|LV-4202||12v|1s9|o
+Naktsmājas|h|3||Vaidavas iela 15|LV-4201||zg|1gx|o
+Siltumnīca|mh||||LV-4224||117|28d|o
+Vidzeme|h|||Ausekļa iela 31|LV-4201||zl|1is|o
+Jaunāmuiža apartamenti|ap||6||LV-4224||u2|20h|mo
+Gaujas ielas apartamenti|ap||3|Gaujas iela 11|LV-4201||11i|1oz|mo
+Kaktuss Apartamenti|ap||3|Stacijas iela 45|LV-4201||yg|1uc|mo
+Rumido Suite|ap||3|Ziemeļu iela 37B|LV-4201||14w|1lh|mo
+Riga Street Apartment 54|ap||2|Rīgas iela 54|LV-4201||11g|1ka|mo
+Rīgas ielas 20 apartaments|ap||2|Rīgas iela 20|LV-4201||12e|1od|mo
+Timemachine Apartment|ap||2|Krāču iela 2|LV-4201||117|1ro|mo
+Baumanis|ap|||Kārļa Baumaņa iela 5|LV-4201||127|1oz|mo
+Parka Apartamenti|ap|||Lucas iela 8|LV-4202||13q|1rc|mo

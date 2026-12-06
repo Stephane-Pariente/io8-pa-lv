@@ -1,0 +1,4 @@
+@lv_pale|57.5|24.3|lv|Pāle
+Province|mo||||LV-4052||1km|2sw|o
+Smēdes|mh||||LV-4052||1ak|2uc|o
+Svētupes|mh||||LV-4054||1oj|1gy|o

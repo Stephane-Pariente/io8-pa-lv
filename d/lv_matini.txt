@@ -1,0 +1,6 @@
+@lv_matini|56.9|24.7|lv|Matiņi
+SPA viesnīca Ezeri|h|3|30|Saltavota iela 32|LV-2150||1sf|16u|o
+Santa|h||14||LV-2150||1s3|14g|o
+Vālodzes|mh||6|Saltavota iela 54|LV-2150||1sj|19l|o
+Kārumnieki|mh||||LV-2150||1r9|16n|o
+Appartement touristique (nom non renseigné)|ap||||||1hg|109|mo

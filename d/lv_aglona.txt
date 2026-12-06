@@ -1,0 +1,5 @@
+@lv_aglona|56.0|26.8|lv|Aglona
+Malvīnes|mh||||||xs|1i3|o
+Upenīte|mh||||LV-5304||wg|1h9|o
+Viesu Māja "Pie Vijas"|mh|||Daugavpils iela 7|LV-5304||111|1k1|o
+Ēdene|mh||||||1pt|wu|o

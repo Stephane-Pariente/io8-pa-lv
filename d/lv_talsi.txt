@@ -1,0 +1,5 @@
+@lv_talsi|57.1|22.1|lv|Talsi
+Talsi|h|3|53|Kareivju iela 16|LV-3201||156|3rd|o
+LVM atpūtas un tūrisma centrs "Spāre"|mh||||LV-3298||wv|15c|o
+Saule|h|||Saules iela 19|LV-3201||135|3uq|o
+Appartement touristique (nom non renseigné)|ap|||Kalēju iela 4|LV-3201||146|3ua|mo

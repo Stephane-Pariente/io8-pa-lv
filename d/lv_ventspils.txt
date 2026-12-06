@@ -1,0 +1,51 @@
+@lv_ventspils|57.2|21.4|lv|Ventspils
+Amrai|mh|||Skrundas iela 41|LV-3602||1jg|1it|o
+Anniņas|mh|||Zlēku iela 5|LV-3601||1dt|1b3|o
+Aristokrāts|mh|||Tārgales iela 34|LV-3602||1kc|1j2|o
+Austrumi|mh||||||28t|1x4|o
+Brāzmas|mh||||||29a|1x3|o
+Dienvidi|mh||||||28s|1x1|o
+Dzintari|mh||||||296|1x8|o
+Dzintarjūra|h|3||Ganību iela 26|LV-3601||1gj|190|o
+Dzirkaļi|mh|||K. Valdemāra iela 41|LV-3601||1ht|13s|o
+Figoro|mh|||Pils iela 58|LV-3601||1ia|17u|o
+Jūra|mh|||Jūrmalas iela 4|LV-3601||1gt|13f|o
+Jūras brīze|h|||Vasarnīcu iela 34|LV-3601||1gc|13u|o
+Kaijas|mh||||||299|1xd|o
+Karlīnes nams|mh|||Karlīnes iela 28|LV-3601||1hi|141|o
+Klosteris|mh|||Pils iela 69/71|LV-3601||1i7|17b|o
+Kupfernams|mh|||Kārļa iela 5|LV-3601||1hw|19j|o
+Kāpas|mh||||||298|1x5|o
+Maija|mh|||Latgales iela 3|LV-3601||1ei|1bd|o
+Marta|mh|||Riņķa iela 10|LV-3601||1f5|12m|o
+Mazais namiņš|mh||||||1ht|13v|o
+Mazā magnolija|mh|||Ugāles iela 7|LV-3602||1kr|1ia|o
+Muiža|mo|||Sarkanmuižas dambis 26|LV-3601||1gr|1ek|o
+Olimpiskais centrs "Ventspils"|h|||Lielais prospekts 33|LV-3601||1gl|1b1|o
+Osta|h|3||Dzintaru iela 32|LV-3602||1ke|1eh|o
+Ostmala|mh|||Peldu iela 3|LV-3601||1ia|18w|o
+Panda|mh|||Kuldīgas iela 19|LV-3601||1hx|19y|o
+Pie Kapteiņa|mh|||Kapteiņu iela 8|LV-3601||1hl|14e|o
+Pie Saules laiviņām|ah|||Ganību iela 18|LV-3601||1gz|198|o
+Portoss|mh|||Medņu iela 4|LV-3601||1gl|13p|o
+Raibie logi|h|||Lielais prospekts 61|LV-3601||1gn|16z|o
+Rietumi|mh||||||28q|1x1|o
+Rubīni|mh|||Tārgales iela 34|LV-3602||1kc|1j2|o
+Stella|mh|||Jūras iela 33|LV-3601||1ha|17t|o
+Strādnieku viesnīca|h|||Rindas iela 44A|LV-3602||1jw|1lw|o
+Veldzes nams|mh|||Saules iela 83|LV-3601||1ey|171|o
+Ventspils Augstskolas Tūristu viesnīca|ah|||Inženieru iela 101|LV-3601||1fd|14h|o
+Villa "Leonardo"|mh|||Vasarnīcu iela 48|LV-3601||1fl|12n|o
+Villa "Magonīte"|mh|||Vasarnīcu iela 23|LV-3601||1g1|13r|o
+Villa "Ostmala"|mh|||Vasarnīcu iela 32|LV-3601||1gi|13v|o
+Villa Elena|mh|||Inženieru iela 107|LV-3601||1ft|13v|o
+Villa Langberg Spa & Hotel|h|||Kuldīgas iela 63|LV-3601||1gc|19z|o
+Vilnis|h|3||Talsu iela 5|LV-3602||1kb|1fb|o
+Vilnīši⁩ 1|mh||||||293|1wv|o
+Vilnīši⁩ 2|mh||||||293|1ws|o
+Ziemeļi|mh||||||28w|1x0|o
+40 Saules|ap|||Saules iela 40|LV-3601||1gv|185|mo
+Chesters apartments 1|ap|||Rindas iela 23|LV-3602||1jg|1km|mo
+Maison d'hôtes (nom non renseigné)|mh|||Medņu iela 1|LV-3601||1gf|13r|mo
+Ostsee Apartments|ap|||Kapteiņu iela 1|LV-3601||1hs|14j|mo
+Zaļais namiņš|ap|||Ganību iela 2|LV-3601||1hm|19d|mo

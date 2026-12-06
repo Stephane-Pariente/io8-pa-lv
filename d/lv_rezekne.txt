@@ -1,0 +1,7 @@
+@lv_rezekne|56.3|27.2|lv|Rēzekne
+Hotel Kolonna Rēzekne|h|3||Brīvības iela 2|LV-4601||1jq|zb|o
+Latgale|h|||Atbrīvošanas aleja 98|LV-4601||1l3|10f|o
+Rebir|mo|||Atbrīvošanas aleja 159|LV-4604||1s4|13z|o
+Restart|h|||Stacijas iela 30B|LV-4601||1nb|15s|o
+An Apartment|ap|||Atbrīvošanas aleja 75|LV-4601||1kg|zp|mo
+Old Believers Apartment|ap|||Siņicina iela 2|LV-4601||1go|134|mo

@@ -1,0 +1,5 @@
+@lv_dikli|57.4|24.9|lv|Dikļi
+Lantus|mh||9||LV-4208||1sk|2nd|o
+Dikļu pils|h||||LV-4223||1j0|1kb|o
+Lauvaskalnu Nami|mh||||LV-4004||xe|yv|o
+Vieslavas|ah||||LV-4206||25r|2kc|o

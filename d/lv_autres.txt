@@ -1,0 +1,15 @@
+@lv_autres|57.1|22.0|lv|Lettonie
+SPA Hotel Usma|h||||LV-3619||12u|1as|o
+B5|ch||||||12w|1b3|mo
+C1|ch||||||12q|1ax|mo
+C2|ch||||||12p|1ax|mo
+C3|ch||||||12q|1az|mo
+C4|ch||||||12p|1az|mo
+C6|ch||||||12w|1b5|mo
+C7|ch||||||12w|1b7|mo
+C8|ch||||||12w|1ba|mo
+C9|ch||||||12w|1bc|mo
+Chalet (nom non renseigné)|ch||||||12s|1bl|mo
+Lakši|ch||||LV-3619||152|zz|mo
+V1|ch||||||12l|1bc|mo
+V2|ch||||||12j|1bd|mo

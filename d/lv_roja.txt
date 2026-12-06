@@ -1,0 +1,3 @@
+@lv_roja|57.3|22.6|lv|Roja
+Roja|h|||Jūras iela 6|LV-3264||1lr|1j9|o
+Vecmuižas|mh|||Ķirķraga iela 55|LV-3264||1f2|1yb|o

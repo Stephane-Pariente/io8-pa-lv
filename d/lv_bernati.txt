@@ -1,0 +1,5 @@
+@lv_bernati|56.2|20.8|lv|Bernāti
+Atmatas|mh||||LV-3473||1fs|1g3|o
+Chill Inn|h||||LV-3473||1fk|1gf|o
+Draudzība|mh||||LV-3473||1by|1dn|o
+Sīpoli|mh||||LV-3473||1fj|1ia|o

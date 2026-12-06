@@ -1,0 +1,3 @@
+@lv_smiltene|57.3|25.7|lv|Smiltene
+Katabakas|h||10|Rīgas iela 7|LV-4729||xb|1h1|o
+Brūzis|h|||Brūža iela 2|LV-4729||zi|1ny|o

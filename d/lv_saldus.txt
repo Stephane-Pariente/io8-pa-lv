@@ -1,0 +1,5 @@
+@lv_saldus|56.5|22.2|lv|Saldus
+Kalnsētas|h|||Kalnsētas iela 20|LV-3801||1aj|2fb|o
+Pavasari|mh||||LV-3333||2rl|13p|o
+Stikla pērlītes|h|||Rīgas iela 10A|LV-3801||19o|29v|o
+Hôtel (nom non renseigné)|h|||Lielā iela 10|LV-3801||199|292|mo

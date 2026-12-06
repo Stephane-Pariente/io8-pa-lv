@@ -1,0 +1,5 @@
+@lv_dzimtmisa|56.5|24.1|lv|Dzimtmisa
+Motelis Brencis|mo||23||LV-3913||141|zu|o
+Nams FORREST|mh||||LV-3913||1ci|1bb|o
+PirCmāja|mh||||LV-3913||1g7|xh|o
+Pogas|mh||||LV-3913||1dd|15c|o

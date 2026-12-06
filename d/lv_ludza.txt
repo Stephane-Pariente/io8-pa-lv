@@ -1,0 +1,6 @@
+@lv_ludza|56.4|27.4|lv|Ludza
+Komutator|h|||1. maija iela 1|LV-5701||14e|2if|o
+Lucia|h|||Kr. Barona iela 20|LV-5701||14s|2i8|o
+Zilgme|mh||||||16f|1wc|o
+Auberge de jeunesse (nom non renseigné)|ah|||Tālavijas iela 28|LV-5701||15c|2in|mo
+Meirānu Krasts|ch||||||1pu|10a|mo

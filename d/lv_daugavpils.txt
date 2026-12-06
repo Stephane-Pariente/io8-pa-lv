@@ -1,0 +1,21 @@
+@lv_daugavpils|55.6|26.4|lv|Daugavpils
+Park Hotel Latgola|h||116|Ģimnāzijas iela 46|LV-5401||23i|wk|o
+Biplan|h|3|29|18. novembra iela 50|LV-5401||22b|10c|o
+Celtnieks|h||19|Jelgavas iela 7|LV-5404||24e|15p|o
+Hotel Teika D|h||6|Varšavas iela 4|LV-5404||23d|12i|o
+Biplan City|h|||Viestura iela 21|LV-5401||230|yu|o
+Daugavpils Family Hotel Apartment|h||||||22u|w0|o
+Dienesta viesnīca|ah|||Stacijas iela 47A|LV-5401||23q|zy|o
+Dinaburg SPA|h|3||Dobeles iela 39|LV-5404||24p|14a|o
+Duets|mh|2||2. Preču iela 1|LV-5401||25g|10c|o
+Erfolg|h|||Nometņu iela 25A|LV-5401||21r|118|o
+HomeLike Hotel|h|4||Mihoelsa iela 66|LV-5401||23r|xm|o
+Leo|h|||Krāslavas iela 58|LV-5401||23x|yx|o
+Paradīze|mh|||18. novembra iela 193C|LV-5417||264|17n|o
+Rebir|h|3||Vienības iela 19|LV-5401||234|w4|o
+SanMari|h|||Stacijas iela 46|LV-5401||24k|z6|o
+Silene Resort & SPA|h|4|||LV-5470||xq|2zf|o
+Verina|h|||Ģimnāzijas iela 42|LV-5401||23a|wp|o
+Villa Ksenija|h|4||Varšavas iela 17|LV-5404||242|11a|o
+Maison d'hôtes (nom non renseigné)|mh|||Puškina iela 117A|LV-5417||268|16a|mo
+correct location Viestura apartamenti|ap|||Viestura iela 70|LV-5401||23t|ya|mo

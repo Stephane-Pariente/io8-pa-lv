@@ -1,0 +1,167 @@
+@lv_riga|56.7|23.8|lv|Rīga
+Radisson Blu - Hotel Latvija|h||571|Elizabetes iela 55|LV-1010||1yu|2ga|o
+AC Hotel by Marriott Riga|h||230|Dzirnavu iela 33|LV-1010||1zv|2f2|o
+Park Inn by Radisson|h|4|178|Krogus iela 1|LV-1048||1wi|250|o
+Wellton Hotel Riga & SPA|h|4|174|Vaļņu iela 49|LV-1050||1wf|2f6|o
+Rixwell Elefant Hotel|h|4|157|Kalnciema iela 90|LV-1046||1tv|1wn|o
+Grand Hotel Kempinski Riga|h|5|150|Aspazijas bulvāris 22|LV-1050||1x7|2ez|o
+Wellton Centrum Hotel & SPA|h|4|144|Kalēju iela 33|LV-1050||1wn|2eu|o
+Pullman Riga Old Town|h|5|130|Jēkaba iela 24|LV-1050||1y2|2cu|o
+Hilton Garden Inn Riga Old Town|h|4|100|Grēcinieku iela 25|LV-1050||1wl|2dg|o
+Rixwell Old Riga Palace Hotel|h|4|100|Minsterejas iela 8/10|LV-1050||1w3|2dy|o
+Amella|h||90|Emīlijas Benjamiņas iela 8|LV-1050||1vk|2hy|o
+Monika Centrum Hotel|h||80|Elizabetes iela 21|LV-1010||1zw|2cq|o
+Rixwell Gertrude Hotel|h|4|79|Ģertrūdes iela 70|LV-1009||1xk|2ky|o
+Irina Hotel|h|3|75|Merķeļa iela 12|LV-1050||1x1|2gy|o
+Rixwell Terrace Design Hotel|h|4|40||||20m|2db|o
+Mosaic|h|2|16|Elizabetes iela 31B|LV-1010||1zt|2e7|o
+Janne Hotel|h|3|14|Pilsoņu iela 18|LV-1002||1sf|230|o
+Man-Tess|h||11|Teātra iela 6|LV-1050||1x0|2en|o
+P6 Old Town Apartments|h||9|Pasta iela 6|LV-1050||1w0|2e4|o
+Auči|h||7||LV-2121||191|3gl|o
+A1 Hotel|h|||Ģertrūdes iela 48A|LV-1011||1y8|2jv|o
+Aleksandraapartments|h|||Ausekļa iela 2|LV-1010||204|2bh|o
+Annabella|h|||Caunes iela 15|LV-1006||267|30e|o
+Aparthotel Aurum|h|||Dzirnavu iela 113|LV-1011||1xd|2i9|o
+Aparthotel Autosole|h|||Hospitāļu iela 7A|LV-1013||22y|2la|o
+Aston Hotel Riga|mh|||Brīvības iela 48/50|LV-1011||1yz|2gz|o
+Autosole|mo|||Ernestīnes iela 33|LV-1083||1uh|21i|o
+Avalon|h||||||1w7|2en|o
+Avitar hotel|h|||Krišjāņa Valdemāra iela 127|LV-1013||22d|2jt|o
+Baltic City Hostel|ah|||Merķeļa iela 1|LV-1050||1wz|2gs|o
+Baltā Māja|h|||Zolitūdes iela 51|LV-1029||1wn|1jk|o
+Baltā kaza|h|||Jāņa Daliņa iela 3|LV-1013||22z|2ji|o
+Bella Center Hotel|h|||Piena iela 13|LV-1045||22v|2cq|o
+Bellevue Park Hotel Riga|h|||Slokas iela 1 k-1|LV-1048||1v5|267|o
+Bergs|h|||Elizabetes iela 83/85|LV-1050||1xk|2hk|o
+Best Hotel|h|||Ģimnastikas iela 9|LV-1004||1o9|27g|o
+Best hostelis|ah|||Aleksandra Čaka iela 52|LV-1011||1yn|2kj|o
+Blue Bird Hostel|ah|||Tirgoņu iela 4|LV-1050||1x6|2d8|o
+Bridge Hotel|h|||Daugavgrīvas iela 6|LV-1048||1wj|25g|o
+Brigita|h|||Saulkalnes iela 11|LV-1058||1nh|2b9|o
+Brivibas|ah|||Brīvības iela 57|LV-1010||1zm|2hr|o
+Carillon Aparthotel|h|||Pils iela 13|LV-1050||1xh|2c5|o
+Central Hostel|ah|||Ernesta Birznieka-Upīša iela 20|LV-1050||1x9|2jf|o
+Central Park Hostel|ah|||Elizabetes iela 103|LV-1050||1wp|2ht|o
+Cinnamon Sally's backpacker hostel|ah|||Merķeļa iela 1|LV-1050||1wz|2gu|o
+City Westa Hotel Viesnīca|h|||Spīķeru iela 4|LV-1050||1vk|2fz|o
+Dandelion Apartments Lāčplēša|h|||Lāčplēša iela 12|LV-1010||1z9|2h3|o
+Dienesta viesnīca|h|||Gāles iela 17|LV-1015||2kf|2gf|o
+Dodo Hotel|h|||Jersikas iela 1|LV-1003||1uf|2mu|o
+Doma|ah|||Šķūņu iela 16|LV-1050||1x8|2da|o
+Dome hotel|h|||Miesnieku iela 4|LV-1050||1xe|2ca|o
+Dreamfill|h|||Baznīcas iela 33|LV-1010||1zr|2hf|o
+Duck Republik Student Hotel Riga|h|||Lauvas iela 1|LV-1003||1uq|2qm|o
+Duntes 60|ah|||Duntes iela 60|LV-1005||29e|2i2|o
+Edvards|h|3||Dzirnavu iela 45|LV-1010||1ze|2fu|o
+Ekes konvents|h|||Skārņu iela 22|LV-1050||1wu|2e4|o
+Elephant|ah|||Sesku iela 4|LV-1035||1vw|2vq|o
+Elizabete|h||||||20m|2d8|o
+Elizabetes nams|h|3|||||1zr|2dr|o
+Eurostars Metropole|h|4||Aspazijas bulvāris 36|LV-1050||1wl|2ff|o
+Felicia|h|3||Stirnu iela 32B|LV-1084||20e|301|o
+Forums|h|||Vaļņu iela 45|LV-1050||1wi|2f5|o
+Funky Hostel|ah|||Krišjāņa Barona iela 25|LV-1011||1y8|2i1|o
+Gallery Park Hotel|h|||Krišjāņa Valdemāra iela 7|LV-1010||1yy|2e3|o
+Garden Palace|h|||Grēcinieku iela 28|LV-1050||1wi|2db|o
+Gobas Street Apartment|mh|||Gobas iela 32|LV-1016||2j9|1yp|o
+Grand Palace Hotel|h|5||Pils iela 12|LV-1050||1xi|2c6|o
+Grand Poet Hotel by Semarah|h|||Raiņa bulvāris 6|LV-1050||1yg|2eb|o
+Green Cat Rooms|ah|||Merķeļa iela 6|LV-1050||1x9|2gs|o
+Gutenbergs|h|||Doma laukums 1|LV-1050||1x9|2c8|o
+H Apartamenti|mh|||Baznīcas iela 45|LV-1010||20a|2i2|o
+Hanza Hotel|h|||Elijas iela 7|LV-1050||1v8|2ht|o
+Hestia Hotel Draugi|h|||Mārstaļu iela 3|LV-1050||1wi|2e4|o
+Hestia Hotel Jugend|h|||Pulkveža Brieža iela 9 k-1|LV-1010||20a|2cu|o
+Hotel Jūrnieks|h|||Sofijas iela 8|LV-1005||2b7|2gx|o
+Hotel Lytagra|h|||Čuibes iela 16|LV-1063||1gx|3bz|o
+Hotel Neiburgs|h|||Jauniela 25/27|LV-1050||1x0|2cv|o
+Hotel TOSS|h|||Ķengaraga iela 6C|LV-1063||1oc|2u7|o
+Ibis Riga Centre|h|3||Marijas iela 5|LV-1050||1x5|2h3|o
+Islande Hotel|h|4||Ķīpsalas iela 2|LV-1048||1xs|26w|o
+Jakob Lenz|mh|||Lenču iela 2|LV-1010||20n|2e6|o
+Justus|h|||Jauniela 24|LV-1050||1x0|2cr|o
+Keizarmežs|h|||Ezermalas iela 30|LV-1014||2c2|2v4|o
+Knight's Court|h|||Bruņinieku iela 75D|LV-1009||1y7|2m4|o
+Laine|h|3||Skolas iela 11|LV-1010||1zi|2ga|o
+Liberty Hotel|h|||Zigfrīda Annas Meierovica bulvāris 18|LV-1050||1xl|2eh|o
+Lighthouse Hostel and rooms|ah|||Merķeļa iela 1|LV-1050||1wz|2gu|o
+Linovo|h|||Pērnavas iela 32|LV-1009||20h|2pl|o
+Martas Street Hostel|ah|||Martas iela 9|LV-1011||1yx|2j9|o
+Martin|h|||Dārziņu 21. līnija 28|LV-1063||19j|3mn|o
+Mercure Riga Centre|h|||Elizabetes iela 101|LV-1050||1ws|2hz|o
+Meteors|ah|||Pilsoņu iela 1A|LV-1002||1tr|236|o
+Monte Kristo|h|||Kalēju iela 56|LV-1050||1wi|2f0|o
+Multilux|h|||Krišjāņa Barona iela 37|LV-1011||1yr|2iw|o
+MyHostel|ah|||Mazā Krasta iela 37A|LV-1003||1ui|2il|o
+NB Hotel|h|3||Konsula iela 1|LV-1007||1y6|20r|o
+OK Hotel|h|||Slokas iela 12|LV-1048||1w2|24h|o
+Old City Boutique Hotel|h|4||Teātra iela 10|LV-1050||1x3|2ep|o
+Old Riga Boutique Hotel "Vecriga"|h|||Gleznotāju iela 12/14|LV-1050||1x6|2eh|o
+Old Town Apartment|ah|||Mārstaļu iela 12|LV-1050||1wf|2e6|o
+Online Hotel KaBerg|h|||Kastrānes iela 1 k-2|LV-1039||22t|2x4|o
+Opera|h|||Raiņa bulvāris 33|LV-1050||1wv|2gk|o
+Oskars|h|||Krustabaznīcas iela 9|LV-1006||27m|30z|o
+Park Inn by Radisson Residence Riga Barona|h|||Krišjāņa Barona iela 40A|LV-1011||1ye|2ip|o
+PatefonRooms|h|||Ernesta Birznieka-Upīša iela 20C|LV-1050||1x7|2jp|o
+Placis|h|||Laimdotas iela 2A|LV-1006||24a|2zb|o
+Prima|ah|||Mazā Lubānas iela 6|LV-1019||1tb|2sx|o
+Primo Hotel|h|||Nometņu iela 62B|LV-1002||1tp|23i|o
+RER hostel|h|||Ganību dambis 47|LV-1005||28v|2h2|o
+Radisson Blu|h|||Kuģu iela 24|LV-1048||1vq|29m|o
+Radisson Blu Elizabete Hotel|h|||Elizabetes iela 73|LV-1050||1y3|2h5|o
+Radisson Blu Rīdzene|h|||Reimersa iela 1|LV-1050||1yg|2ep|o
+Radisson Old Town Riga|h|||Zigfrīda Annas Meierovica bulvāris 10|LV-1050||1xs|2e2|o
+Red Nose|ah|||Jāņa iela 14|LV-1050||1wq|2ee|o
+Riga Backpackers Hostel|ah|||Alksnāja iela 6|LV-1050||1wg|2ee|o
+Riga Old Town Hostel|ah|||Vaļņu iela 43|LV-1050||1wj|2f5|o
+Riga Student Hostel|ah|||Teātra iela 12|LV-1050||1x4|2er|o
+Riga Well|h|||Lastādijas iela 32|LV-1050||1uu|2hb|o
+Rija VEF Hotel|h|||Brīvības gatve 199C|LV-1039||23j|2s0|o
+Riverside Hotel|h|||Natana Barkana iela 5|LV-1003||1uz|2k5|o
+Rixwell Domus Hotel|h|||Tirgoņu iela 9|LV-1050||1x4|2d4|o
+Rixwell Konventa Sēta Hotel|h|||Kalēju iela 9/11|LV-1050||1wz|2e7|o
+Sabina|h|||Stūrmaņu iela 27|LV-1016||2kh|1x4|o
+Salve|h|4||Ernesta Birznieka-Upīša iela 27|LV-1011||1xf|2jz|o
+Serzemand|h|||Pludmales iela 10|LV-1030||2x6|2e8|o
+Sherlock|h|||Mazā Monētu iela 3|LV-1050||1x5|2dc|o
+Sonada|h|||Ģertrūdes iela 129|LV-1009||1wt|2mx|o
+Spāre|h|||Spāres iela 3|LV-1002||1rl|1xs|o
+St. Peter's|h|||Peldu iela 23|LV-1050||1wd|2de|o
+Stabu Sēta Residence|h|||Stabu iela 8|LV-1010||1zy|2hl|o
+Strops|mo|||Salaspils iela 16A|LV-1057||1ov|2yf|o
+TIAMO Riga|ah|||Aleksandra Čaka iela 103|LV-1011||1zo|2m7|o
+Tallink Hotel Rīga|h|4||Elizabetes iela 24|LV-1050||1x3|2hk|o
+The Naughty Squirrel Backpackers Hostel|ah|||Kalēju iela 50|LV-1050||1wl|2ey|o
+Tomo|h|||Raunas iela 44|LV-1039||22n|2xt|o
+Tower hostel|ah|||Brīvības iela 200B|LV-1012||22k|2qg|o
+Tree House Hostel|ah|||Kaļķu iela 11A|LV-1050||1xf|2e5|o
+Tribe|h|||Krišjāņa Valdemāra iela 23|LV-1010||1zf|2fe|o
+Two Wheels|h|||Baložu iela 12|LV-1048||1w1|241|o
+Vantis|h|||Tīklu iela 10|LV-1048||20a|26m|o
+Viktorija|h|||Aleksandra Čaka iela 55|LV-1011||1yq|2kh|o
+Vilmāja|h|||Ilmājas iela 12|LV-1004||1nl|2c3|o
+Wellton Riverside SPA Hotel|h|4||11. novembra krastmala 33|LV-1050||1w3|2dk|o
+Youthments|ah|||Indriķa iela 8B|LV-1004||1r7|27f|o
+le Chevalier Relais|h|||Kaļķu iela 20|LV-1050||1xa|2e6|o
+Hôtel (nom non renseigné)|h||50||||1a9|3ec|mo
+Riga Lux Apartments|ap||23|Skolas iela 20|LV-1010||1zo|2gs|mo
+MIRO Rooms Skolas|ap||3|Skolas iela 14|LV-1010||1zk|2gi|mo
+Appartement touristique (nom non renseigné)|ap|||Avotu iela 43B|LV-1009||1y1|2lw|mo
+Appartement touristique (nom non renseigné)|ap|||Matīsa iela 43|LV-1009||1yy|2lp|mo
+Appartement touristique (nom non renseigné)|ap|||Dzirnavu iela 31|LV-1010||202|2eq|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Ģertrūdes iela 41|LV-1011||1ym|2jk|mo
+Cozy 1-bedroom apartment|ap|||Robežu iela 4|LV-1004||1p5|27o|mo
+Hôtel (nom non renseigné)|h|||Mālpils iela 7|LV-1013||226|2gz|mo
+Hôtel (nom non renseigné)|h|||Slokas iela 1 k-1|LV-1048||1v3|266|mo
+Hôtel (nom non renseigné)|h|||Ventspils iela 67|LV-1046||1te|1v5|mo
+Hôtel (nom non renseigné)|h|||Ausekļa iela 22|LV-1010||20w|2bm|mo
+Hôtel (nom non renseigné)|h||||||1ug|1gm|mo
+Maison d'hôtes (nom non renseigné)|mh|||Trīsciema 2. līnija 10|LV-1023||2qb|2l0|mo
+Old Riga Apartment Kaleju Street|ap|||Kalēju iela 74|LV-1050||1w7|2ek|mo
+Olgas Apartment|ap|||Olgas iela 3|LV-1048||1v8|24c|mo
+Rustic Apartments|ap|||Aldaru iela 11|LV-1050||1xt|2d2|mo
+Santa's Apartments|ap|||Dzirnavu iela 92|LV-1050||1xl|2i0|mo
+St Roland|ap|||Kaļķu iela 11|LV-1050||1xd|2e8|mo
+Ventspils Loft|ap|||Ventspils iela 63C|LV-1046||1t3|1w2|mo
+Viršu iela|ap|||Augusta Deglava iela 61|LV-1035||1xq|2y4|mo

@@ -1,0 +1,4 @@
+@lv_straupe|57.2|24.8|lv|Straupe
+Vējiņi|mh||||LV-4152||12t|tc|o
+Maison d'hôtes (nom non renseigné)|mh|||Bērzu iela 2|LV-4152||17p|16i|mo
+Upeslejas|ap||||LV-4152||19h|18j|mo

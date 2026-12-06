@@ -1,0 +1,5 @@
+@lv_mazmezotne|56.3|23.7|lv|Mazmežotne
+Mazmežotnes muiža|h||||LV-3921||10g|2ot|o
+Hôtel (nom non renseigné)|h||||LV-3921||10h|2oo|mo
+Hôtel (nom non renseigné)|h||||||110|2of|mo
+Maison d'hôtes (nom non renseigné)|mh||||LV-3037||1li|17h|mo

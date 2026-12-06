@@ -1,0 +1,3 @@
+@lv_jelgavkrasti|57.3|24.3|lv|Jelgavkrasti
+Meke|h||8||LV-4023||13h|zg|o
+Pernigele|h||||LV-4023||1bq|12v|o

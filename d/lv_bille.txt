@@ -1,0 +1,6 @@
+@lv_bille|57.1|25.1|lv|Bille
+Bille viesu nams|mh||||LV-4139||wv|12u|o
+Brīvnieki (Marijas)|h||||LV-4139||12p|uo|o
+Kārļamuiža|h||||LV-4139||130|v7|o
+Laimes ligzda|mh||||LV-4101||17c|13u|o
+Hôtel (nom non renseigné)|h||||LV-4139||12z|vi|mo

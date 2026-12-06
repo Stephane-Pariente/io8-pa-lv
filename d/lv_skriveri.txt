@@ -1,0 +1,4 @@
+@lv_skriveri|56.5|25.0|lv|Skrīveri
+Viesu nams "Zilais Zirgs"|mh||||LV-5125||y1|xc|o
+Chalet (nom non renseigné)|ch||||||1pr|1xz|mo
+Villa Lakstīgalas|ch|||Lakstīgalu iela 24|LV-5125||117|xb|mo

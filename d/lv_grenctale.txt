@@ -1,0 +1,4 @@
+@lv_grenctale|56.2|24.1|lv|Grenctāle
+Chalet (nom non renseigné)|ch||||||up|1cy|mo
+Hôtel (nom non renseigné)|h||||LV-3907||v1|1vr|mo
+Krāces|ch||||||vk|1cn|mo

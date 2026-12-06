@@ -1,0 +1,8 @@
+@lv_kraslava|55.7|26.9|lv|Krāslava
+Arkādija|mh||||LV-5668||1bi|21e|o
+Gliemji|mh||||||1en|27b|o
+Klajumi|mh||||LV-5668||1a5|19u|o
+Priedaine|mh|||Klusā iela 2|LV-5601||1i4|1y5|o
+Pūce|mh|||Artilērijas iela 18|LV-5601||1h4|27s|o
+Upes dižvietas|mh||||LV-5601||1iu|1ax|o
+Zive|mh|||Pārceltuves iela 14|LV-5601||1ig|20j|o

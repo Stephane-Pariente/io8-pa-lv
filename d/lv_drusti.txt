@@ -1,0 +1,7 @@
+@lv_drusti|57.0|25.5|lv|Drusti
+Urbiņi|mh||2||||14j|1il|o
+Drustu muižas Kavalieru nams|mh|||Skolas iela 1|LV-4132||1sk|2pl|o
+Jaundrustu muiža|mh||||LV-4132||1l7|3nl|o
+Pļavnas|mh||||LV-4132||1zw|2r7|o
+Vanagkalni|mh||||LV-4125||vp|3ge|o
+Ūdensrozes|mh||||LV-4132||1lu|2uy|o

@@ -1,0 +1,1151 @@
+@lv_riga|56.7|23.8|lv|Rīga
+Radisson Blu - Hotel Latvija|h||571|Elizabetes iela 55|LV-1010||1yu|2ga|o
+AC Hotel by Marriott Riga|h||230|Dzirnavu iela 33|LV-1010||1zv|2f2|o
+Park Inn by Radisson|h|4|178|Krogus iela 1|LV-1048||1wi|250|o
+Wellton Hotel Riga & SPA|h|4|174|Vaļņu iela 49|LV-1050||1wf|2f6|o
+Rixwell Elefant Hotel|h|4|157|Kalnciema iela 90|LV-1046||1tv|1wn|o
+Grand Hotel Kempinski Riga|h|5|150|Aspazijas bulvāris 22|LV-1050||1x7|2ez|o
+Wellton Centrum Hotel & SPA|h|4|144|Kalēju iela 33|LV-1050||1wn|2eu|o
+Pullman Riga Old Town|h|5|130|Jēkaba iela 24|LV-1050||1y2|2cu|o
+Hilton Garden Inn Riga Old Town|h|4|100|Grēcinieku iela 25|LV-1050||1wl|2dg|o
+Rixwell Old Riga Palace Hotel|h|4|100|Minsterejas iela 8/10|LV-1050||1w3|2dy|o
+Amella|h||90|Emīlijas Benjamiņas iela 8|LV-1050||1vk|2hy|o
+Monika Centrum Hotel|h||80|Elizabetes iela 21|LV-1010||1zw|2cq|o
+Rixwell Gertrude Hotel|h|4|79|Ģertrūdes iela 70|LV-1009||1xk|2ky|o
+Irina Hotel|h|3|75|Merķeļa iela 12|LV-1050||1x1|2gy|o
+Rixwell Terrace Design Hotel|h|4|40||||20m|2db|o
+Mosaic|h|2|16|Elizabetes iela 31B|LV-1010||1zt|2e7|o
+Janne Hotel|h|3|14|Pilsoņu iela 18|LV-1002||1sf|230|o
+Man-Tess|h||11|Teātra iela 6|LV-1050||1x0|2en|o
+P6 Old Town Apartments|h||9|Pasta iela 6|LV-1050||1w0|2e4|o
+Auči|h||7||LV-2121||191|3gl|o
+A1 Hotel|h|||Ģertrūdes iela 48A|LV-1011||1y8|2jv|o
+Aleksandraapartments|h|||Ausekļa iela 2|LV-1010||204|2bh|o
+Annabella|h|||Caunes iela 15|LV-1006||267|30e|o
+Aparthotel Aurum|h|||Dzirnavu iela 113|LV-1011||1xd|2i9|o
+Aparthotel Autosole|h|||Hospitāļu iela 7A|LV-1013||22y|2la|o
+Aston Hotel Riga|mh|||Brīvības iela 48/50|LV-1011||1yz|2gz|o
+Autosole|mo|||Ernestīnes iela 33|LV-1083||1uh|21i|o
+Avalon|h||||||1w7|2en|o
+Avitar hotel|h|||Krišjāņa Valdemāra iela 127|LV-1013||22d|2jt|o
+Baltic City Hostel|ah|||Merķeļa iela 1|LV-1050||1wz|2gs|o
+Baltā Māja|h|||Zolitūdes iela 51|LV-1029||1wn|1jk|o
+Baltā kaza|h|||Jāņa Daliņa iela 3|LV-1013||22z|2ji|o
+Bella Center Hotel|h|||Piena iela 13|LV-1045||22v|2cq|o
+Bellevue Park Hotel Riga|h|||Slokas iela 1 k-1|LV-1048||1v5|267|o
+Bergs|h|||Elizabetes iela 83/85|LV-1050||1xk|2hk|o
+Best Hotel|h|||Ģimnastikas iela 9|LV-1004||1o9|27g|o
+Best hostelis|ah|||Aleksandra Čaka iela 52|LV-1011||1yn|2kj|o
+Blue Bird Hostel|ah|||Tirgoņu iela 4|LV-1050||1x6|2d8|o
+Bridge Hotel|h|||Daugavgrīvas iela 6|LV-1048||1wj|25g|o
+Brigita|h|||Saulkalnes iela 11|LV-1058||1nh|2b9|o
+Brivibas|ah|||Brīvības iela 57|LV-1010||1zm|2hr|o
+Carillon Aparthotel|h|||Pils iela 13|LV-1050||1xh|2c5|o
+Central Hostel|ah|||Ernesta Birznieka-Upīša iela 20|LV-1050||1x9|2jf|o
+Central Park Hostel|ah|||Elizabetes iela 103|LV-1050||1wp|2ht|o
+Cinnamon Sally's backpacker hostel|ah|||Merķeļa iela 1|LV-1050||1wz|2gu|o
+City Westa Hotel Viesnīca|h|||Spīķeru iela 4|LV-1050||1vk|2fz|o
+Dandelion Apartments Lāčplēša|h|||Lāčplēša iela 12|LV-1010||1z9|2h3|o
+Dienesta viesnīca|h|||Gāles iela 17|LV-1015||2kf|2gf|o
+Dodo Hotel|h|||Jersikas iela 1|LV-1003||1uf|2mu|o
+Doma|ah|||Šķūņu iela 16|LV-1050||1x8|2da|o
+Dome hotel|h|||Miesnieku iela 4|LV-1050||1xe|2ca|o
+Dreamfill|h|||Baznīcas iela 33|LV-1010||1zr|2hf|o
+Duck Republik Student Hotel Riga|h|||Lauvas iela 1|LV-1003||1uq|2qm|o
+Duntes 60|ah|||Duntes iela 60|LV-1005||29e|2i2|o
+Edvards|h|3||Dzirnavu iela 45|LV-1010||1ze|2fu|o
+Ekes konvents|h|||Skārņu iela 22|LV-1050||1wu|2e4|o
+Elephant|ah|||Sesku iela 4|LV-1035||1vw|2vq|o
+Elizabete|h||||||20m|2d8|o
+Elizabetes nams|h|3|||||1zr|2dr|o
+Eurostars Metropole|h|4||Aspazijas bulvāris 36|LV-1050||1wl|2ff|o
+Felicia|h|3||Stirnu iela 32B|LV-1084||20e|301|o
+Forums|h|||Vaļņu iela 45|LV-1050||1wi|2f5|o
+Funky Hostel|ah|||Krišjāņa Barona iela 25|LV-1011||1y8|2i1|o
+Gallery Park Hotel|h|||Krišjāņa Valdemāra iela 7|LV-1010||1yy|2e3|o
+Garden Palace|h|||Grēcinieku iela 28|LV-1050||1wi|2db|o
+Gobas Street Apartment|mh|||Gobas iela 32|LV-1016||2j9|1yp|o
+Grand Palace Hotel|h|5||Pils iela 12|LV-1050||1xi|2c6|o
+Grand Poet Hotel by Semarah|h|||Raiņa bulvāris 6|LV-1050||1yg|2eb|o
+Green Cat Rooms|ah|||Merķeļa iela 6|LV-1050||1x9|2gs|o
+Gutenbergs|h|||Doma laukums 1|LV-1050||1x9|2c8|o
+H Apartamenti|mh|||Baznīcas iela 45|LV-1010||20a|2i2|o
+Hanza Hotel|h|||Elijas iela 7|LV-1050||1v8|2ht|o
+Hestia Hotel Draugi|h|||Mārstaļu iela 3|LV-1050||1wi|2e4|o
+Hestia Hotel Jugend|h|||Pulkveža Brieža iela 9 k-1|LV-1010||20a|2cu|o
+Hotel Jūrnieks|h|||Sofijas iela 8|LV-1005||2b7|2gx|o
+Hotel Lytagra|h|||Čuibes iela 16|LV-1063||1gx|3bz|o
+Hotel Neiburgs|h|||Jauniela 25/27|LV-1050||1x0|2cv|o
+Hotel TOSS|h|||Ķengaraga iela 6C|LV-1063||1oc|2u7|o
+Ibis Riga Centre|h|3||Marijas iela 5|LV-1050||1x5|2h3|o
+Islande Hotel|h|4||Ķīpsalas iela 2|LV-1048||1xs|26w|o
+Jakob Lenz|mh|||Lenču iela 2|LV-1010||20n|2e6|o
+Justus|h|||Jauniela 24|LV-1050||1x0|2cr|o
+Keizarmežs|h|||Ezermalas iela 30|LV-1014||2c2|2v4|o
+Knight's Court|h|||Bruņinieku iela 75D|LV-1009||1y7|2m4|o
+Laine|h|3||Skolas iela 11|LV-1010||1zi|2ga|o
+Liberty Hotel|h|||Zigfrīda Annas Meierovica bulvāris 18|LV-1050||1xl|2eh|o
+Lighthouse Hostel and rooms|ah|||Merķeļa iela 1|LV-1050||1wz|2gu|o
+Linovo|h|||Pērnavas iela 32|LV-1009||20h|2pl|o
+Martas Street Hostel|ah|||Martas iela 9|LV-1011||1yx|2j9|o
+Martin|h|||Dārziņu 21. līnija 28|LV-1063||19j|3mn|o
+Mercure Riga Centre|h|||Elizabetes iela 101|LV-1050||1ws|2hz|o
+Meteors|ah|||Pilsoņu iela 1A|LV-1002||1tr|236|o
+Monte Kristo|h|||Kalēju iela 56|LV-1050||1wi|2f0|o
+Multilux|h|||Krišjāņa Barona iela 37|LV-1011||1yr|2iw|o
+MyHostel|ah|||Mazā Krasta iela 37A|LV-1003||1ui|2il|o
+NB Hotel|h|3||Konsula iela 1|LV-1007||1y6|20r|o
+OK Hotel|h|||Slokas iela 12|LV-1048||1w2|24h|o
+Old City Boutique Hotel|h|4||Teātra iela 10|LV-1050||1x3|2ep|o
+Old Riga Boutique Hotel "Vecriga"|h|||Gleznotāju iela 12/14|LV-1050||1x6|2eh|o
+Old Town Apartment|ah|||Mārstaļu iela 12|LV-1050||1wf|2e6|o
+Online Hotel KaBerg|h|||Kastrānes iela 1 k-2|LV-1039||22t|2x4|o
+Opera|h|||Raiņa bulvāris 33|LV-1050||1wv|2gk|o
+Oskars|h|||Krustabaznīcas iela 9|LV-1006||27m|30z|o
+Park Inn by Radisson Residence Riga Barona|h|||Krišjāņa Barona iela 40A|LV-1011||1ye|2ip|o
+PatefonRooms|h|||Ernesta Birznieka-Upīša iela 20C|LV-1050||1x7|2jp|o
+Placis|h|||Laimdotas iela 2A|LV-1006||24a|2zb|o
+Prima|ah|||Mazā Lubānas iela 6|LV-1019||1tb|2sx|o
+Primo Hotel|h|||Nometņu iela 62B|LV-1002||1tp|23i|o
+RER hostel|h|||Ganību dambis 47|LV-1005||28v|2h2|o
+Radisson Blu|h|||Kuģu iela 24|LV-1048||1vq|29m|o
+Radisson Blu Elizabete Hotel|h|||Elizabetes iela 73|LV-1050||1y3|2h5|o
+Radisson Blu Rīdzene|h|||Reimersa iela 1|LV-1050||1yg|2ep|o
+Radisson Old Town Riga|h|||Zigfrīda Annas Meierovica bulvāris 10|LV-1050||1xs|2e2|o
+Red Nose|ah|||Jāņa iela 14|LV-1050||1wq|2ee|o
+Riga Backpackers Hostel|ah|||Alksnāja iela 6|LV-1050||1wg|2ee|o
+Riga Old Town Hostel|ah|||Vaļņu iela 43|LV-1050||1wj|2f5|o
+Riga Student Hostel|ah|||Teātra iela 12|LV-1050||1x4|2er|o
+Riga Well|h|||Lastādijas iela 32|LV-1050||1uu|2hb|o
+Rija VEF Hotel|h|||Brīvības gatve 199C|LV-1039||23j|2s0|o
+Riverside Hotel|h|||Natana Barkana iela 5|LV-1003||1uz|2k5|o
+Rixwell Domus Hotel|h|||Tirgoņu iela 9|LV-1050||1x4|2d4|o
+Rixwell Konventa Sēta Hotel|h|||Kalēju iela 9/11|LV-1050||1wz|2e7|o
+Sabina|h|||Stūrmaņu iela 27|LV-1016||2kh|1x4|o
+Salve|h|4||Ernesta Birznieka-Upīša iela 27|LV-1011||1xf|2jz|o
+Serzemand|h|||Pludmales iela 10|LV-1030||2x6|2e8|o
+Sherlock|h|||Mazā Monētu iela 3|LV-1050||1x5|2dc|o
+Sonada|h|||Ģertrūdes iela 129|LV-1009||1wt|2mx|o
+Spāre|h|||Spāres iela 3|LV-1002||1rl|1xs|o
+St. Peter's|h|||Peldu iela 23|LV-1050||1wd|2de|o
+Stabu Sēta Residence|h|||Stabu iela 8|LV-1010||1zy|2hl|o
+Strops|mo|||Salaspils iela 16A|LV-1057||1ov|2yf|o
+TIAMO Riga|ah|||Aleksandra Čaka iela 103|LV-1011||1zo|2m7|o
+Tallink Hotel Rīga|h|4||Elizabetes iela 24|LV-1050||1x3|2hk|o
+The Naughty Squirrel Backpackers Hostel|ah|||Kalēju iela 50|LV-1050||1wl|2ey|o
+Tomo|h|||Raunas iela 44|LV-1039||22n|2xt|o
+Tower hostel|ah|||Brīvības iela 200B|LV-1012||22k|2qg|o
+Tree House Hostel|ah|||Kaļķu iela 11A|LV-1050||1xf|2e5|o
+Tribe|h|||Krišjāņa Valdemāra iela 23|LV-1010||1zf|2fe|o
+Two Wheels|h|||Baložu iela 12|LV-1048||1w1|241|o
+Vantis|h|||Tīklu iela 10|LV-1048||20a|26m|o
+Viktorija|h|||Aleksandra Čaka iela 55|LV-1011||1yq|2kh|o
+Vilmāja|h|||Ilmājas iela 12|LV-1004||1nl|2c3|o
+Wellton Riverside SPA Hotel|h|4||11. novembra krastmala 33|LV-1050||1w3|2dk|o
+Youthments|ah|||Indriķa iela 8B|LV-1004||1r7|27f|o
+le Chevalier Relais|h|||Kaļķu iela 20|LV-1050||1xa|2e6|o
+Hôtel (nom non renseigné)|h||50||||1a9|3ec|mo
+Riga Lux Apartments|ap||23|Skolas iela 20|LV-1010||1zo|2gs|mo
+MIRO Rooms Skolas|ap||3|Skolas iela 14|LV-1010||1zk|2gi|mo
+Appartement touristique (nom non renseigné)|ap|||Avotu iela 43B|LV-1009||1y1|2lw|mo
+Appartement touristique (nom non renseigné)|ap|||Matīsa iela 43|LV-1009||1yy|2lp|mo
+Appartement touristique (nom non renseigné)|ap|||Dzirnavu iela 31|LV-1010||202|2eq|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Ģertrūdes iela 41|LV-1011||1ym|2jk|mo
+Cozy 1-bedroom apartment|ap|||Robežu iela 4|LV-1004||1p5|27o|mo
+Hôtel (nom non renseigné)|h|||Mālpils iela 7|LV-1013||226|2gz|mo
+Hôtel (nom non renseigné)|h|||Slokas iela 1 k-1|LV-1048||1v3|266|mo
+Hôtel (nom non renseigné)|h|||Ventspils iela 67|LV-1046||1te|1v5|mo
+Hôtel (nom non renseigné)|h|||Ausekļa iela 22|LV-1010||20w|2bm|mo
+Hôtel (nom non renseigné)|h||||||1ug|1gm|mo
+Maison d'hôtes (nom non renseigné)|mh|||Trīsciema 2. līnija 10|LV-1023||2qb|2l0|mo
+Old Riga Apartment Kaleju Street|ap|||Kalēju iela 74|LV-1050||1w7|2ek|mo
+Olgas Apartment|ap|||Olgas iela 3|LV-1048||1v8|24c|mo
+Rustic Apartments|ap|||Aldaru iela 11|LV-1050||1xt|2d2|mo
+Santa's Apartments|ap|||Dzirnavu iela 92|LV-1050||1xl|2i0|mo
+St Roland|ap|||Kaļķu iela 11|LV-1050||1xd|2e8|mo
+Ventspils Loft|ap|||Ventspils iela 63C|LV-1046||1t3|1w2|mo
+Viršu iela|ap|||Augusta Deglava iela 61|LV-1035||1xq|2y4|mo
+@lv_jurmala|56.8|23.3|lv|Jūrmala
+Kūrorta rehabilitācijas centrs "Jaunķemeri"|h||203|Kolkas iela 20|LV-2012||1b1|21b|o
+Dzintars|h||35|Edinburgas prospekts 15|LV-2015||1c9|408|o
+Beltes|mh||4||||16s|2lj|o
+Airava|mh|||Jomas iela 42 k-3|LV-2015||1bu|3up|o
+Alba|h|||Dārzu iela 9 k-1|LV-2008||195|39d|o
+Amber Sea Hotel|h|4||Dzintaru prospekts 68|LV-2015||1eg|44p|o
+Apartments Livia|mh|||Smilšu iela 10|LV-2015||1cd|3v3|o
+Baltic Beach Hotel|h|5|||||1cs|3tz|o
+Concordia|h|||Konkordijas iela 64|LV-2015||1a8|3y5|o
+Daina|h|3|||||18z|35q|o
+Dzintari Park Hostel|ah|||Piestātnes iela 14 k-4|LV-2015||1dd|41y|o
+Dzintarkrasts|h|||Zvīņu iela 2|LV-2012||1bn|24e|o
+Eiropa|h|||Jūras iela 56|LV-2015||1d3|3xf|o
+Elīna|h|||Lienes iela 43 k-2|LV-2015||1bw|3xm|o
+Guest House Melon|mh|||Raudas iela 3|LV-2016||196|2fr|o
+Hapi|mh|||Raiņa iela 101|LV-2016||18u|2e6|o
+Hasc Hostel|ah|||Lienes iela 16/18|LV-2015||1bj|3ws|o
+Hotel Jūrmala SPA|h|4||Jomas iela 47/49|LV-2015||1ce|3vt|o
+Hotel Villa Joma|h|||Jomas iela 90|LV-2015||1cj|3y6|o
+Katrin|h|||Meža prospekts 32|LV-2010||1et|4ac|o
+Kurši|h|||Ceriņu iela 22|LV-2015||1ah|3lu|o
+Lielupe|h|3||Bulduru prospekts 64/68|LV-2010||1ff|4bq|o
+LightHouse|h|||Gulbenes iela 1A|LV-2015||1e8|417|o
+Los Bomberos|h|||Meža prospekts 42A|LV-2010||1f4|4bs|o
+Majori Guesthouse|mh|||Omnibusa iela 13|LV-2015||1cf|3ue|o
+Melnais Stārķis|mo|||Kolkas iela 12|LV-2012||1cm|1yi|o
+NRC "Vaivari"|h|2||Asaru prospekts 61|LV-2008||188|2u9|o
+New Boutique Hotel|h|||Jaunā iela 12|LV-2015||1cj|3wb|o
+Parus|h|||Smilšu iela 2|LV-2015||1cn|3v4|o
+Pegasa pils|h|||Jūras iela 60|LV-2015||1d6|3y1|o
+Pine Cube|mh|||Dzintaru prospekts 50|LV-2015||1e0|42s|o
+Rockin' Papas Hotel|h|||Bulduru prospekts 30|LV-2010||1ez|48m|o
+SIVA hotel|h|||Dubultu prospekts 59|LV-2015||1ac|3i8|o
+SIVA hotel|h|||Dubultu prospekts 71|LV-2015||1a5|3gk|o
+Sanatorija "Belorusija"|h|||Bulduru prospekts 4/8|LV-2010||1eh|469|o
+Staburags, Holiday home|mh|||Staburaga iela 5|LV-2011||16u|2jp|o
+Sunset Hotel|h|||Pilsoņu iela 9|LV-2015||1cj|3vq|o
+The Home|h|||Dzintaru prospekts 32|LV-2015||1dm|412|o
+Valensija Hotell|h|||Lienes iela 36|LV-2015||1bv|3yb|o
+Vila Joma|h|||Jomas iela 90|LV-2015||1cj|3y5|o
+Ķemeri|h|||Tukuma iela 2|LV-2012||12q|1ft|o
+Cozy Riverside Cottage|ap||1|Rītupes iela 15A|LV-2011||11r|2xt|mo
+Appartement touristique (nom non renseigné)|ap|||Poruka prospekts 61 k-4|LV-2008||19f|3fq|mo
+Appartment Jurmala|ap|||Jasmīnu iela 10|LV-2010||1du|4ar|mo
+Hôtel (nom non renseigné)|h|||Jomas iela 64A k-3|LV-2015||1c7|3wc|mo
+Hôtel (nom non renseigné)|h|||Smilšu iela 11|LV-2015||1c9|3vb|mo
+Hôtel (nom non renseigné)|h|||Lienes iela 36|LV-2015||1bv|3yb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rīgas iela 36|LV-2015||1b0|3yi|mo
+Motel (nom non renseigné)|mo|||Druvu iela 21|LV-2008||15o|3hg|mo
+Olivia|ap|||Dzintaru prospekts 4|LV-2015||1d4|3yl|mo
+Sunrise Apartments|ap|||Lienes iela 12 k-1|LV-2015||1bj|3w9|mo
+@lv_ventspils|57.2|21.4|lv|Ventspils
+Amrai|mh|||Skrundas iela 41|LV-3602||1jg|1it|o
+Anniņas|mh|||Zlēku iela 5|LV-3601||1dt|1b3|o
+Aristokrāts|mh|||Tārgales iela 34|LV-3602||1kc|1j2|o
+Austrumi|mh||||||28t|1x4|o
+Brāzmas|mh||||||29a|1x3|o
+Dienvidi|mh||||||28s|1x1|o
+Dzintari|mh||||||296|1x8|o
+Dzintarjūra|h|3||Ganību iela 26|LV-3601||1gj|190|o
+Dzirkaļi|mh|||K. Valdemāra iela 41|LV-3601||1ht|13s|o
+Figoro|mh|||Pils iela 58|LV-3601||1ia|17u|o
+Jūra|mh|||Jūrmalas iela 4|LV-3601||1gt|13f|o
+Jūras brīze|h|||Vasarnīcu iela 34|LV-3601||1gc|13u|o
+Kaijas|mh||||||299|1xd|o
+Karlīnes nams|mh|||Karlīnes iela 28|LV-3601||1hi|141|o
+Klosteris|mh|||Pils iela 69/71|LV-3601||1i7|17b|o
+Kupfernams|mh|||Kārļa iela 5|LV-3601||1hw|19j|o
+Kāpas|mh||||||298|1x5|o
+Maija|mh|||Latgales iela 3|LV-3601||1ei|1bd|o
+Marta|mh|||Riņķa iela 10|LV-3601||1f5|12m|o
+Mazais namiņš|mh||||||1ht|13v|o
+Mazā magnolija|mh|||Ugāles iela 7|LV-3602||1kr|1ia|o
+Muiža|mo|||Sarkanmuižas dambis 26|LV-3601||1gr|1ek|o
+Olimpiskais centrs "Ventspils"|h|||Lielais prospekts 33|LV-3601||1gl|1b1|o
+Osta|h|3||Dzintaru iela 32|LV-3602||1ke|1eh|o
+Ostmala|mh|||Peldu iela 3|LV-3601||1ia|18w|o
+Panda|mh|||Kuldīgas iela 19|LV-3601||1hx|19y|o
+Pie Kapteiņa|mh|||Kapteiņu iela 8|LV-3601||1hl|14e|o
+Pie Saules laiviņām|ah|||Ganību iela 18|LV-3601||1gz|198|o
+Portoss|mh|||Medņu iela 4|LV-3601||1gl|13p|o
+Raibie logi|h|||Lielais prospekts 61|LV-3601||1gn|16z|o
+Rietumi|mh||||||28q|1x1|o
+Rubīni|mh|||Tārgales iela 34|LV-3602||1kc|1j2|o
+Stella|mh|||Jūras iela 33|LV-3601||1ha|17t|o
+Strādnieku viesnīca|h|||Rindas iela 44A|LV-3602||1jw|1lw|o
+Veldzes nams|mh|||Saules iela 83|LV-3601||1ey|171|o
+Ventspils Augstskolas Tūristu viesnīca|ah|||Inženieru iela 101|LV-3601||1fd|14h|o
+Villa "Leonardo"|mh|||Vasarnīcu iela 48|LV-3601||1fl|12n|o
+Villa "Magonīte"|mh|||Vasarnīcu iela 23|LV-3601||1g1|13r|o
+Villa "Ostmala"|mh|||Vasarnīcu iela 32|LV-3601||1gi|13v|o
+Villa Elena|mh|||Inženieru iela 107|LV-3601||1ft|13v|o
+Villa Langberg Spa & Hotel|h|||Kuldīgas iela 63|LV-3601||1gc|19z|o
+Vilnis|h|3||Talsu iela 5|LV-3602||1kb|1fb|o
+Vilnīši⁩ 1|mh||||||293|1wv|o
+Vilnīši⁩ 2|mh||||||293|1ws|o
+Ziemeļi|mh||||||28w|1x0|o
+40 Saules|ap|||Saules iela 40|LV-3601||1gv|185|mo
+Chesters apartments 1|ap|||Rindas iela 23|LV-3602||1jg|1km|mo
+Maison d'hôtes (nom non renseigné)|mh|||Medņu iela 1|LV-3601||1gf|13r|mo
+Ostsee Apartments|ap|||Kapteiņu iela 1|LV-3601||1hs|14j|mo
+Zaļais namiņš|ap|||Ganību iela 2|LV-3601||1hm|19d|mo
+@lv_sigulda|57.0|24.6|lv|Sigulda
+Good Stay Segevold|h|4|43|Mālpils iela 4B|LV-2150||13x|1zg|o
+Sigulda|h|3|43|Pils iela 6|LV-2150||176|1y7|o
+Aparjods|h|3|30|Ventas iela 1B|LV-2150||13c|1vx|o
+Pils|h|3|13|Pils iela 4B|LV-2150||16x|1yd|o
+Hotel Kaupo|h||10||LV-2150||138|1v1|o
+Villa Alberta|mh||10|Līvkalna iela 10A|LV-2150||1a5|20y|o
+Parks|mh||6|Atbrīvotāju iela 1|LV-2150||178|1zu|o
+MyHostel Voyage|ah||5||LV-2150||136|1v0|o
+Brūveri|mh||||LV-2150||176|1p3|o
+Bucefāls|mh||||||16r|2ba|o
+Bēršas|mh||||LV-2150||1ew|20t|o
+Kaba|ah|||Puķu iela 2|LV-2150||12x|1oi|o
+Kaķis|h|||Pils iela 8A|LV-2150||17g|1xy|o
+Kaķu māja|ah|||Raiņa iela 5A|LV-2150||18b|1y1|o
+Kaķu māja|h|||Pils iela 8|LV-2150||17f|1xt|o
+Kaķītis|h|||Kalna iela 4|LV-2150||13s|1rp|o
+Krimuldas pils|h|||Mednieku iela 3|LV-2150||1ak|1ru|o
+Krusttēvu māja|mh|||Jura Ozola iela 12|LV-2150||16n|240|o
+Livonija|mh|||Pulkveža Brieža iela 55|LV-2150||15k|202|o
+Mazais Līvkalns|mh|||Līvkalna iela 6|LV-2150||19b|1zu|o
+Prieka pietura|mh|||Stacijas iela 6|LV-2150||15v|1w5|o
+Prieka pietura|mh|||Šveices iela 23B|LV-2150||16p|1wg|o
+Villa Vanilla|h|||Lāčplēša iela 14|LV-2150||18k|1x7|o
+Četri gadalaiki|mh||||LV-2145||1n9|1it|o
+Appartement touristique (nom non renseigné)|ap||||||13s|1es|mo
+Maison d'hôtes (nom non renseigné)|mh||||LV-2150||1dh|21z|mo
+Mednieku namiņš|ch||||LV-2150||18z|1qo|mo
+Pilskalni|ch||||||1at|22j|mo
+@lv_liepaja|56.3|20.8|lv|Liepāja
+Hotel Linda|h||15|Bernātu iela 11|LV-3401||1jr|1ml|o
+Amrita|h|4||Rīgas iela 7/9|LV-3401||1nk|1ng|o
+Art Hotel Roma Liepaja|h|||Zivju iela 3|LV-3401||1ll|1n2|o
+Boutique Hotel Roze|h|||Rožu iela 37|LV-3401||1kl|1j9|o
+Brīze|ah|||Oskara Kalpaka iela 68/70|LV-3405||1sj|1kg|o
+Ezera Māja|mh|||Ezera iela 39|LV-3401||1jx|1mc|o
+Fontaine Hotel|h|||Jūras iela 24|LV-3401||1ms|1m1|o
+Hotel Liepāja|h||||||1qx|1tk|o
+Jugend|h|||Toma iela 46|LV-3401||1l2|1ke|o
+Kolumbs|h|||Kuršu iela 32|LV-3401||1k0|1lm|o
+Libava|h|||Vecā ostmala 29|LV-3401||1mz|1o1|o
+Liepāja|h|||Krišjāņa Barona iela 14|LV-3401||1kv|1j5|o
+Liepājas Valsts tehnikuma dienesta viesnīca|ah|||Ventspils iela 51A|LV-3405||1tj|1r7|o
+Līva|h|3||Lielā iela 11|LV-3401||1m3|1n0|o
+MORE Hotel|h|||Palmu iela 5|LV-3401||1ks|1nf|o
+Maestro Design Hotel|h|||Jūras iela 22|LV-3401||1mt|1m4|o
+Promenade Hotel|h|||Vecā ostmala 40|LV-3401||1n0|1mt|o
+Pērlīte|ah|||Hika iela 3|LV-3401||1m6|1it|o
+Robržu nams|h|||Robežu iela 7|LV-3401||1j3|1l0|o
+Rozes|h|||Krišjāņa Barona iela 19|LV-3401||1kr|1j5|o
+Sport Hotel|h|||Dzērves iela 9|LV-3411||1hz|1ph|o
+Travellers hostel|ah|||Republikas iela 27|LV-3401||1ls|1jq|o
+Vilhelmine|h|||Krišjāņa Valdemāra iela 9|LV-3401||1ln|1lj|o
+Old Center Apartment|ap||1|Friča Brīvzemnieka iela 12|LV-3401||1mx|1lp|mo
+@lv_daugavpils|55.6|26.4|lv|Daugavpils
+Park Hotel Latgola|h||116|Ģimnāzijas iela 46|LV-5401||23i|wk|o
+Biplan|h|3|29|18. novembra iela 50|LV-5401||22b|10c|o
+Celtnieks|h||19|Jelgavas iela 7|LV-5404||24e|15p|o
+Hotel Teika D|h||6|Varšavas iela 4|LV-5404||23d|12i|o
+Biplan City|h|||Viestura iela 21|LV-5401||230|yu|o
+Daugavpils Family Hotel Apartment|h||||||22u|w0|o
+Dienesta viesnīca|ah|||Stacijas iela 47A|LV-5401||23q|zy|o
+Dinaburg SPA|h|3||Dobeles iela 39|LV-5404||24p|14a|o
+Duets|mh|2||2. Preču iela 1|LV-5401||25g|10c|o
+Erfolg|h|||Nometņu iela 25A|LV-5401||21r|118|o
+HomeLike Hotel|h|4||Mihoelsa iela 66|LV-5401||23r|xm|o
+Leo|h|||Krāslavas iela 58|LV-5401||23x|yx|o
+Paradīze|mh|||18. novembra iela 193C|LV-5417||264|17n|o
+Rebir|h|3||Vienības iela 19|LV-5401||234|w4|o
+SanMari|h|||Stacijas iela 46|LV-5401||24k|z6|o
+Silene Resort & SPA|h|4|||LV-5470||xq|2zf|o
+Verina|h|||Ģimnāzijas iela 42|LV-5401||23a|wp|o
+Villa Ksenija|h|4||Varšavas iela 17|LV-5404||242|11a|o
+Maison d'hôtes (nom non renseigné)|mh|||Puškina iela 117A|LV-5417||268|16a|mo
+correct location Viestura apartamenti|ap|||Viestura iela 70|LV-5401||23t|ya|mo
+@lv_valmiera|57.4|25.2|lv|Valmiera
+Sports Hotel|h||40|Vaidavas iela 15|LV-4201||zg|1gw|o
+Stadium Hotel|h||30|Jāņa Daliņa iela 2|LV-4201||132|1ul|o
+Wolmar|h||30|Tērbatas iela 16A|LV-4202||13u|1s3|o
+Valmieras tehnikuma studentu viesnīca|h||8|Vadu iela 3|LV-4201||zh|1wg|o
+Hotel O.K.|h||7|Cempu iela 8B|LV-4201||xm|1xw|o
+Villa Buta|mh||2|Baltā iela 6|LV-4201||13q|1xo|o
+Daliņu SPA|h|||Jāņa Daliņa iela 2|LV-4201||12y|1ud|o
+Lucas muiža|mh|||Lucas iela 2|LV-4202||12v|1s9|o
+Naktsmājas|h|3||Vaidavas iela 15|LV-4201||zg|1gx|o
+Siltumnīca|mh||||LV-4224||117|28d|o
+Vidzeme|h|||Ausekļa iela 31|LV-4201||zl|1is|o
+Jaunāmuiža apartamenti|ap||6||LV-4224||u2|20h|mo
+Gaujas ielas apartamenti|ap||3|Gaujas iela 11|LV-4201||11i|1oz|mo
+Kaktuss Apartamenti|ap||3|Stacijas iela 45|LV-4201||yg|1uc|mo
+Rumido Suite|ap||3|Ziemeļu iela 37B|LV-4201||14w|1lh|mo
+Riga Street Apartment 54|ap||2|Rīgas iela 54|LV-4201||11g|1ka|mo
+Rīgas ielas 20 apartaments|ap||2|Rīgas iela 20|LV-4201||12e|1od|mo
+Timemachine Apartment|ap||2|Krāču iela 2|LV-4201||117|1ro|mo
+Baumanis|ap|||Kārļa Baumaņa iela 5|LV-4201||127|1oz|mo
+Parka Apartamenti|ap|||Lucas iela 8|LV-4202||13q|1rc|mo
+@lv_cesis|57.1|25.0|lv|Cēsis
+Hotel Cēsis|h||39|Vienības laukums 1|LV-4101||1nh|249|o
+Villa "Santa"|h||30||||1mq|1s0|o
+Villa "Carola"|h||13|Gaujas iela 88|LV-4101||1mh|1ro|o
+Katrīna|h|3|9|Mazā Katrīnas iela 8|LV-4101||1ms|22i|o
+Villa "Ieva"|h||7||||1mn|1ru|o
+ArkHouse|mh|||Ata Kronvalda iela 43A|LV-4101||1km|27o|o
+Atpūta|h|||Cīrulīšu iela 49|LV-4101||1kk|1v7|o
+Estere|mh|||Gaujas iela 50|LV-4101||1lq|1y4|o
+Glūdas grava|mh|||Glūdas iela 6A|LV-4101||1n8|20f|o
+Laba oma|mh|||Meža iela 2|LV-4101||1j4|27c|o
+Oh Deer|mh||||LV-4136||1fu|2gy|o
+Pie Igauņa|mh||||||1pl|2af|o
+Province|h|||Niniera iela 6|LV-4101||1o1|24e|o
+Saule, jūra un kaķi|mh|||Oktobra iela 4|LV-4101||1ot|22b|o
+Ceturtā stāva apartamenti|ap||3|Vāveres iela 9|LV-4101||1kk|25j|mo
+Ainas māja|ap|||Jāņa Poruka iela 31|LV-4101||1nh|2a6|mo
+Appartement touristique (nom non renseigné)|ap||||||1oj|1ws|mo
+Hôtel (nom non renseigné)|h||||LV-4136||1ij|2cp|mo
+Kempings "Ozolkalns"|ch||||||1hx|1nf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1cm|1i1|mo
+@lv_kuldiga|56.8|21.8|lv|Kuldīga
+Ausma hotel|h|||Kalna iela 14|LV-3301||1ar|1c0|o
+Comfort Hotel Kuldīga|h|||Virkas iela 29|LV-3301||1dz|194|o
+Ezīša miga|h|||Pilsētas laukums 6|LV-3301||1b3|18d|o
+Jēkaba sēta|h||||||1aq|193|o
+Metropole|h|3||Baznīcas iela 11|LV-3301||1at|1bk|o
+Noliktava No 5|h|||Pasta iela 5A|LV-3301||1ao|1bq|o
+Polīši|mh||||LV-3301||17i|1q0|o
+Raxti|mh|||Ēdoles iela 11|LV-3301||1b7|15p|o
+Sauleskalni|mh||||LV-3301||158|178|o
+Sīmanis hotel|h|||Liepājas iela 3A|LV-3301||1au|1b8|o
+Viesu nams "Ventas Rumba"|mh||||LV-3301||1b6|1dv|o
+Vikingi|mh||||LV-3301||1kt|1db|o
+Villa Vita|mh||||||1b5|1ha|o
+Virkas muiža|h|||Virkas iela 27|LV-3301||1du|194|o
+Appartement touristique (nom non renseigné)|ap||||||2hu|30c|mo
+Fotogrāfa Apartamenti|ap|||Liepājas iela 1|LV-3301||1as|1bd|mo
+Maison d'hôtes (nom non renseigné)|mh||||||179|1py|mo
+Šaha Kluba Apartamenti|ap|||Skolas iela 4|LV-3301||1av|1ca|mo
+@lv_autres|57.1|22.0|lv|Lettonie
+SPA Hotel Usma|h||||LV-3619||12u|1as|o
+B5|ch||||||12w|1b3|mo
+C1|ch||||||12q|1ax|mo
+C2|ch||||||12p|1ax|mo
+C3|ch||||||12q|1az|mo
+C4|ch||||||12p|1az|mo
+C6|ch||||||12w|1b5|mo
+C7|ch||||||12w|1b7|mo
+C8|ch||||||12w|1ba|mo
+C9|ch||||||12w|1bc|mo
+Chalet (nom non renseigné)|ch||||||12s|1bl|mo
+Lakši|ch||||LV-3619||152|zz|mo
+V1|ch||||||12l|1bc|mo
+V2|ch||||||12j|1bd|mo
+@lv_pavilosta|56.7|21.0|lv|Pāvilosta
+Otto Hotel & Sun|h||24|Dzintaru iela 7|LV-3466||1gi|1ck|o
+Āķagals|h||8|Dzintaru iela 3|LV-3466||1gl|1c4|o
+Amber Vip|h|||Tirgus iela 11A|LV-3466||1he|1e7|o
+Butterfly house|ah|||Sakas iela 7|LV-3466||1bx|1nj|o
+Kemping Levlejas|mh||||LV-3466||15b|1mc|o
+The Lighthouse|mh||||||1f6|1av|o
+Vēju paradīze|h|||Smilšu iela 14|LV-3466||1h1|1fs|o
+Zvilnis|mh|||Smilšu iela 17|LV-3466||1h3|1fx|o
+Peldmāja|ch||||||1g4|1d0|mo
+@lv_tuja|57.3|24.2|lv|Tūja
+Karle külalistemaja|mh||7||LV-4033||2hb|1gk|o
+Jūras Bura|mh|||Jūras iela 41|LV-4022||1et|1f3|o
+Miera maja|h||||||1a1|1jr|o
+Vecmuiža|h||||LV-4022||1no|1ty|o
+Villa Ķurmrags|mh||||LV-4022||1w1|1a1|o
+1|ch||||||1gp|1f6|mo
+2|ch||||||1go|1f6|mo
+Chalet (nom non renseigné)|ch||||||1gu|1eo|mo
+Meleku līcis|ch||||LV-4033||2f0|1gn|mo
+@lv_valka|57.5|25.6|lv|Valka
+Ezernieki|mh||6||LV-4701||2az|2zc|o
+Guest house Reichel|mh||5|Semināra iela 20|LV-4701||23x|38s|o
+Ausmas|mh||||LV-4711||2tv|17y|o
+Bergervilla|mh||||LV-4733||zt|3cg|o
+Latvian Red Cross|ah|||Semināra iela 23|LV-4701||23u|38q|o
+Otra elpa|mh|||Zvaigžņu iela 12|LV-4701||24b|39e|o
+Piiri Hostel|ah|||Rūjienas iela 31|LV-4701||28p|3bk|o
+Viesu nams “Jumis”|mh|||Rīgas iela 12A|LV-4701||24x|39e|o
+Youth hostel|ah|||Semināra iela 21|LV-4701||23u|38v|o
+@lv_madona|56.6|25.9|lv|Madona
+Jaunsīļi|mh||||LV-4825||1bn|3ab|o
+Jānis|mh|||Valmieras iela 1|LV-4801||1yw|2h6|o
+Lielie Kupri|mh||||LV-4846||2nv|1ik|o
+Madona|h|||Saieta laukums 10|LV-4801||1yh|2gs|o
+Rudzons|h|||Saules iela 15|LV-4801||1y1|2h2|o
+Smeceres krogs|h||||LV-4852||1p9|1wz|o
+Chalet (nom non renseigné)|ch||||||1ut|28b|mo
+Chalet (nom non renseigné)|ch||||||309|35e|mo
+Hôtel (nom non renseigné)|h||||LV-4852||1f7|1gd|mo
+@lv_kandava|56.8|22.6|lv|Kandava
+Cyclists' Guest House|mh||2||LV-3124||1xs|2tx|o
+Jaunkrastmali|mh||||LV-3120||1w2|1dk|o
+Kandava|h|||Sabiles iela 3|LV-3120||1tj|1cz|o
+Kukšu Muiža|h||||LV-3128||1db|1zq|o
+Meļķerti|mh||||LV-3120||243|1ar|o
+Rezidence Kurzeme|mh||||LV-3291||2s6|1cz|o
+Sumbrs|mo||||LV-3124||209|1vp|o
+Maison d'hôtes (nom non renseigné)|mh||||LV-3128||171|287|mo
+@lv_aluksne|57.3|26.9|lv|Alūksne
+AAA apartamenti|ah|||Gulbenes iela 3A|LV-4301||vw|137|o
+Atpūtas centrs "Paideri"|h||||LV-4301||vn|1f4|o
+Bahnhofs hotel|h|||Jāņkalna iela 51|LV-4301||vo|14i|o
+Benevilla|h|||Brūža iela 8|LV-4301||yx|15q|o
+Ferdinands|h|||Merķeļa iela 16|LV-4301||us|158|o
+Ierullē|h|||Lielā Ezera iela 2B|LV-4301||yc|15j|o
+Vētraine|mh||||||16v|2r3|o
+Mr. Banga|ap||||LV-4301||za|15n|mo
+@lv_korneti|57.4|26.7|lv|Korneti
+Brīvdienu mājā “Saliņas”|mh||||LV-4335||1ba|2ns|o
+Dabas māja pie Eniķu ezera|mh||||||1ci|10i|o
+Dabas māja pie Ilgāja ezera|mh||||LV-4335||1h0|195|o
+Dabas māja pie Palpiera ezera|mh||||||1do|18t|o
+Dabas māja pie Vaidavas ezera|mh||||||173|360|o
+Ezerlīči|mh||||LV-4335||1gz|1yx|o
+Viesu nams "Kalnarušķi"|mh||||LV-4337||10r|wd|o
+Dabas māja pie Raipala ezera|ch||||||1fb|29q|mo
+@lv_saulkrasti|57.1|24.2|lv|Saulkrasti
+Jauneglītes|mh||||||1rj|1vd|o
+Minhauzena Unda|h|||Ainažu iela 74|LV-2161||1h7|1no|o
+Pie Maijas|mo|||Murjāņu iela 3|LV-2160||17q|1ng|o
+Pine Resort|h|||Rīgas iela 28|LV-2160||12h|1j3|o
+Saulrieti|h|||Raiņa iela 11|LV-2160||191|1me|o
+Terēza|mh|||Akācijas iela 1A|LV-2160||1f4|1nv|o
+Villa Gaida|mh|||Rīgas iela 32A|LV-2160||12r|1jd|o
+Jūras priede|ch|||Upes iela 56|LV-2161||1p0|1lo|mo
+@lv_jelgava|56.4|23.6|lv|Jelgava
+Jelgava|h|3|30|Lielā iela 6|LV-3001||1yf|zu|o
+Ielejas|mh||||LV-3020||17h|156|o
+Līči|mh||||LV-3031||1un|1dd|o
+Rikap co-living|ah|||Sesavas iela 11|LV-3002||1wq|16u|o
+Riverside|mo|||Birzes iela 49|LV-3002||1vx|16p|o
+Senlīči|h||||LV-3031||1ud|1dm|o
+Zemgale|h|||Skautu iela 2|LV-3002||20g|13k|o
+@lv_pape|56.0|20.9|lv|Pape
+Aulaukio Baltija|mh||||LV-3477||1bi|xe|o
+Jurgi|mh||||LV-3477||1by|wy|o
+Pape Rogas|mh||||||1aw|xm|o
+Papes Čakstes|mh||||LV-3477||19m|ye|o
+Pas Antana|mh||||||1b8|xl|o
+Pūķrags|mh||||LV-3477||19s|xp|o
+Maison d'hôtes (nom non renseigné)|mh||||LV-3477||16u|zr|mo
+@lv_raiskums|57.2|24.9|lv|Raiskums
+Augstrozes Raiskuma muižā|mh||||LV-4146||v9|1zf|o
+Hotel Zaķīši|h|||Aroniju iela 3|LV-4146||vs|1ym|o
+Ungurmalas|mh||||LV-4146||14i|1il|o
+Chalet (nom non renseigné)|ch||||||wr|1x7|mo
+Quadruple Cabin #11|ch||||||wr|1wz|mo
+Quadruple Cabin #12|ch||||||wr|1x0|mo
+Quadruple Cabin #14|ch||||||ws|1x1|mo
+@lv_malpils|56.9|24.7|lv|Mālpils
+Aleks Dālderi|mh|||Sudas iela 9|LV-2152||x6|1wu|o
+Mālpils muiža|h|||Pils iela 6|LV-2152||tk|1xb|o
+WakeMālpils brīvdienu mājas|h||||LV-2152||vu|1xw|o
+Švinkates|mh||||LV-2154||z7|11f|o
+Jaunlīdumnieki|ch||||||zz|1u2|mo
+Maison d'hôtes (nom non renseigné)|mh||||LV-2170||1e1|2rm|mo
+Upeskrasti|ch|||Mergupes iela 6|LV-2152||ub|238|mo
+@lv_vecumnieki|56.3|24.3|lv|Vecumnieki
+Lielzemenes|mh||||LV-3933||2hs|1ir|o
+Makšķernieku paradīze|h||||LV-5106||1kj|3ce|o
+Semo Guest house|mh|||Bauskas iela 18B|LV-3933||2d1|1q6|o
+Viesu nams "Kalēju māja"|mh|||Sporta iela 1|LV-3933||2cw|1oz|o
+Viesu nams Satekas|ah||||LV-3933||2n6|zf|o
+Holiday home Slokas|ch||||||2eu|1hh|mo
+Maison d'hôtes (nom non renseigné)|mh||||LV-3905||132|25j|mo
+@lv_kraslava|55.7|26.9|lv|Krāslava
+Arkādija|mh||||LV-5668||1bi|21e|o
+Gliemji|mh||||||1en|27b|o
+Klajumi|mh||||LV-5668||1a5|19u|o
+Priedaine|mh|||Klusā iela 2|LV-5601||1i4|1y5|o
+Pūce|mh|||Artilērijas iela 18|LV-5601||1h4|27s|o
+Upes dižvietas|mh||||LV-5601||1iu|1ax|o
+Zive|mh|||Pārceltuves iela 14|LV-5601||1ig|20j|o
+@lv_jurkalne|56.8|21.2|lv|Jūrkalne
+Meža Spa|mh||||LV-3626||1zt|1wa|o
+Pilsberģu krogs|h||||LV-3626||1ln|1fi|o
+Zaķu krogs|mh||||LV-3626||1sq|1ns|o
+Zītari|mh||||||1j5|1cf|o
+Mēness|ap||||||200|1w1|mo
+Saule|ap||||LV-3626||1zs|1w1|mo
+Čiekurs|ap||||||1zn|1w2|mo
+@lv_skipi|55.9|27.1|lv|Šķipi
+Pingvīns|h||14||||yu|w4|o
+Diva Dorzi|mh||||||tw|13v|o
+Lejasmalas|h||||LV-5681||yq|w4|o
+Mazais ronis|h||||||yn|wn|o
+Maison d'hôtes (nom non renseigné)|mh||||||tw|140|mo
+Upes māja|ch||||||y2|wq|mo
+@lv_drusti|57.0|25.5|lv|Drusti
+Urbiņi|mh||2||||14j|1il|o
+Drustu muižas Kavalieru nams|mh|||Skolas iela 1|LV-4132||1sk|2pl|o
+Jaundrustu muiža|mh||||LV-4132||1l7|3nl|o
+Pļavnas|mh||||LV-4132||1zw|2r7|o
+Vanagkalni|mh||||LV-4125||vp|3ge|o
+Ūdensrozes|mh||||LV-4132||1lu|2uy|o
+@lv_ragana|57.0|24.4|lv|Ragana
+Raganu ligzda|mo|||Tirgus iela 1|LV-2144||1dz|2ev|o
+Saulgoži|mh||||LV-2142||143|1ew|o
+Sorbas|mo||||LV-2136||vp|1qr|o
+Zuši|mh||||LV-2141||zz|1rv|o
+Citi Krasti Eco SPA Residence|ch||||||10d|1qg|mo
+Motel (nom non renseigné)|mo||||LV-2136||vm|1qh|mo
+@lv_rezekne|56.3|27.2|lv|Rēzekne
+Hotel Kolonna Rēzekne|h|3||Brīvības iela 2|LV-4601||1jq|zb|o
+Latgale|h|||Atbrīvošanas aleja 98|LV-4601||1l3|10f|o
+Rebir|mo|||Atbrīvošanas aleja 159|LV-4604||1s4|13z|o
+Restart|h|||Stacijas iela 30B|LV-4601||1nb|15s|o
+An Apartment|ap|||Atbrīvošanas aleja 75|LV-4601||1kg|zp|mo
+Old Believers Apartment|ap|||Siņicina iela 2|LV-4601||1go|134|mo
+@lv_jekabpils|56.3|25.7|lv|Jēkabpils
+Ceļinieks|h|||Rīgas iela 33|LV-5202||1ij|1kh|o
+Daugavkrasti|h|||Mežrūpnieku iela 2|LV-5201||1io|1hq|o
+Hercogs Jēkabs|h|||Brīvības iela 184|LV-5201||1jf|19a|o
+Luiize|h|||Brīvības iela 190|LV-5201||1jh|196|o
+Vārpa|h|||Andreja Pormaļa iela 106|LV-5201||1j0|13c|o
+Atpūtas komplekss "Radži"|ap|||Zīriņu iela 5B|LV-5201||1dp|13v|mo
+@lv_gulbene|57.0|26.4|lv|Gulbene
+Baltā Pils|h|||Brīvības iela 18|LV-4401||193|2s0|o
+Mežasētas|mh||||LV-4429||18g|258|o
+Ozoldruvas|mh||||LV-4428||1ee|1il|o
+Upatnieki|mh||||LV-4429||11s|2fc|o
+Āres|mh||||LV-4429||10w|2bt|o
+Gundegas|ch||||||1yc|wu|mo
+@lv_matini|56.9|24.7|lv|Matiņi
+SPA viesnīca Ezeri|h|3|30|Saltavota iela 32|LV-2150||1sf|16u|o
+Santa|h||14||LV-2150||1s3|14g|o
+Vālodzes|mh||6|Saltavota iela 54|LV-2150||1sj|19l|o
+Kārumnieki|mh||||LV-2150||1r9|16n|o
+Appartement touristique (nom non renseigné)|ap||||||1hg|109|mo
+@lv_milzkalne|56.8|23.1|lv|Milzkalne
+Šlokenbekas muiža|h||15||LV-3148||1cn|zg|o
+Graviņas|ah||||LV-3129||1ge|1km|o
+Milzkalne.lv|mh||||LV-3148||1ej|11w|o
+Hôtel (nom non renseigné)|h||||LV-3129||1jw|u5|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1m5|ui|mo
+@lv_tervete|56.3|23.2|lv|Tērvete
+LVM dabas parka glempings|mh||14||||1i8|1l2|o
+Viesnīca Zoltners|h||9||LV-3730||1iw|ti|o
+Pūteļkrogs|mh||||LV-3011||1ik|1vh|o
+Sprīdīši|mh||||LV-3730||1ey|1d2|o
+Maison d'hôtes (nom non renseigné)|mh||||||1i7|1ki|mo
+@lv_berzciems|57.1|23.0|lv|Bērzciems
+Zušu sēta|mh||3||LV-3113||138|1cf|o
+Mazā kaija|h||2||LV-3113||144|1ck|o
+Tauriņkrasti|mh||||LV-3113||16v|1c2|o
+Vizbuļi|h||||||12b|1c8|o
+Zušu klēts|ap||4||LV-3113||139|1c7|mo
+@lv_rauna|57.1|25.4|lv|Rauna
+Naktsmītnes Raunas centrā|h||2|Cēsu iela 2|LV-4131||1sc|1m3|o
+Hostelis Nr.2|ah|||Rīgas iela 2|LV-4131||1s6|1m4|o
+Jaun-Ieviņas|mh||||||1dl|1ll|o
+Kalna Spāriņi|mh||||LV-4126||1t6|zz|o
+Lubūži|mh||||LV-4131||1ed|2ej|o
+@lv_pedvale|56.7|22.3|lv|Pedvāle
+Juku dzirnavas|mo||||LV-3875||19g|1ir|o
+Plosti|ah||||LV-3120||2i2|2qd|o
+Plostkrogs|h||||LV-3294||2h3|2nx|o
+Saules|mh||||LV-3132||2fx|2a3|o
+Maison d'hôtes (nom non renseigné)|mh||||LV-3294||2kp|21z|mo
+@lv_bille|57.1|25.1|lv|Bille
+Bille viesu nams|mh||||LV-4139||wv|12u|o
+Brīvnieki (Marijas)|h||||LV-4139||12p|uo|o
+Kārļamuiža|h||||LV-4139||130|v7|o
+Laimes ligzda|mh||||LV-4101||17c|13u|o
+Hôtel (nom non renseigné)|h||||LV-4139||12z|vi|mo
+@lv_plavinas|56.4|25.5|lv|Pļaviņas
+Mailes|mh||||LV-5109||2h8|26z|o
+Motelis Bu-Bu|mo||||LV-5120||1kr|1an|o
+Sprīdīši|mh||||LV-5232||1gd|189|o
+Meždārzi|ap||||LV-5204||179|1z9|mo
+Motel (nom non renseigné)|mo|||Daugavas iela 30|LV-5120||1o0|1ph|mo
+@lv_ludza|56.4|27.4|lv|Ludza
+Komutator|h|||1. maija iela 1|LV-5701||14e|2if|o
+Lucia|h|||Kr. Barona iela 20|LV-5701||14s|2i8|o
+Zilgme|mh||||||16f|1wc|o
+Auberge de jeunesse (nom non renseigné)|ah|||Tālavijas iela 28|LV-5701||15c|2in|mo
+Meirānu Krasts|ch||||||1pu|10a|mo
+@lv_krivina|55.9|27.4|lv|Krivina
+Chalet (nom non renseigné)|ch||||LV-5696||1yn|19i|mo
+Chalet (nom non renseigné)|ch||||||1ge|16n|mo
+Chalet (nom non renseigné)|ch||||||1yl|1dc|mo
+Chalet (nom non renseigné)|ch||||||1gx|16n|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1yl|197|mo
+@lv_kesterciems|56.9|22.9|lv|Ķesterciems
+Hostelis "Pludmalis"|ah||||||1og|2ki|o
+Mucenieki|mh||||LV-3110||1iv|1e3|o
+Piejūras nams|h|||Teitupes iela 30|LV-3113||1pv|2ie|o
+Viesu nams "Rīteņi"|mh||||LV-3113||1o6|2j4|o
+Maison d'hôtes (nom non renseigné)|mh||||||1oe|2km|mo
+@lv_tilisi|56.2|27.3|lv|Tilīši
+Apelsīns|mh||||||18x|132|o
+Citrons|mh||||LV-4617||190|12r|o
+Kastanis|mh||||||194|13b|o
+Rāznas Ezerkrasti|mh||||||19a|141|o
+Maison d'hôtes (nom non renseigné)|mh||||||18u|126|mo
+@lv_dobelnieki|56.7|24.3|lv|Dobelnieki
+Dobelnieku pirts|mh||||LV-5015||1hw|1jd|o
+Kaķumuiža|mh||||LV-5052||17i|1n1|o
+Pierīgas pirtis|mh|||Laukmalas iela 1A|LV-5015||1ge|1om|o
+Ārpus laika|mh||||||1gt|1kj|o
+Maison d'hôtes (nom non renseigné)|mh||||LV-5015||1gt|1kh|mo
+@lv_dundaga|57.4|22.2|lv|Dundaga
+Dundagas pils|ah|||Pils iela 14|LV-3270||uo|17b|o
+Jūras sapņi|mh|||Vīdales iela 2|LV-3270||vk|16e|o
+Pūpoli|mh||||LV-3270||wg|185|o
+Vecskrīveri|mh|||Vīdales iela 4|LV-3270||vs|16t|o
+Apartamenti Dundaga XXL|ap|||Saules iela 5|LV-3270||so|17h|mo
+@lv_klidzina|56.5|24.8|lv|Klidziņa
+Klidziņa|h||||LV-5125||ys|27l|o
+Smiltēni|mh||||LV-5022||18l|zv|o
+Wild Duck|mh||||LV-5033||sf|1p1|o
+Atpūtas bāze "Vitkopi"|ch||||LV-5033||sf|y5|mo
+Seven Mirrors|ch||||||ya|25b|mo
+@lv_sieksate|56.5|21.6|lv|Sieksāte
+Jaunās zives|mh||||LV-3317||21y|268|o
+Lauku kūrorts|mh||||||1oi|1c4|o
+Piena Muiža|h||||LV-3325||1gw|28p|o
+Viesu nams ''Laidi''|mh||||LV-3317||21x|26c|o
+Jaunķibji|ap||||LV-3330||1ie|1oo|mo
+@lv_lidostariga|56.8|23.8|lv|Lidosta "Rīga"
+Hampton by Hilton Riga Airport|h|3|189||LV-2167||y4|1j4|o
+Airport Hotel Māra|h|3|||LV-2167||zd|1la|o
+Keppel Club|h||||LV-1053||xy|1dt|o
+Sky High Hotel|h|||Biroju iela 8|LV-1053||xh|1f5|o
+@lv_talsi|57.1|22.1|lv|Talsi
+Talsi|h|3|53|Kareivju iela 16|LV-3201||156|3rd|o
+LVM atpūtas un tūrisma centrs "Spāre"|mh||||LV-3298||wv|15c|o
+Saule|h|||Saules iela 19|LV-3201||135|3uq|o
+Appartement touristique (nom non renseigné)|ap|||Kalēju iela 4|LV-3201||146|3ua|mo
+@lv_dzimtmisa|56.5|24.1|lv|Dzimtmisa
+Motelis Brencis|mo||23||LV-3913||141|zu|o
+Nams FORREST|mh||||LV-3913||1ci|1bb|o
+PirCmāja|mh||||LV-3913||1g7|xh|o
+Pogas|mh||||LV-3913||1dd|15c|o
+@lv_lubana|56.6|26.4|lv|Lubāna
+LVM atpūtas un tūrisma centrs "Ezernieki"|mh||18||LV-4826||1mw|1a2|o
+Bāka|mh||||LV-4649||1f8|474|o
+Lābānkrogs|mh||||||1tj|1rk|o
+Hôtel (nom non renseigné)|h|||Tilta iela 5|LV-4830||2ci|2gw|mo
+@lv_dikli|57.4|24.9|lv|Dikļi
+Lantus|mh||9||LV-4208||1sk|2nd|o
+Dikļu pils|h||||LV-4223||1j0|1kb|o
+Lauvaskalnu Nami|mh||||LV-4004||xe|yv|o
+Vieslavas|ah||||LV-4206||25r|2kc|o
+@lv_gancevski|55.8|26.1|lv|Gančevski
+Baltin Krogs|mh||||LV-5447||1se|vg|o
+Driģenes|mh||||LV-5447||1mj|vq|o
+Atpūtas bāze "Dubezers"|ch||||LV-5447||1e7|184|mo
+Motel (nom non renseigné)|mo||||LV-5456||1yr|24m|mo
+@lv_limbazi|57.4|24.6|lv|Limbaži
+Lielezers|mh|||Lielezera iela 6|LV-4001||sv|uw|o
+Sportistu viesnīca|h|||Sporta iela 3|LV-4001||tw|u7|o
+Ķipēni|mh||||LV-4061||1hm|1t7|o
+Auberge de jeunesse (nom non renseigné)|ah|||Lielezera iela 33|LV-4001||se|t5|mo
+@lv_ozolnieki|56.5|23.5|lv|Ozolnieki
+Agate Hotel|h|||Skolas iela 16|LV-3018||1hl|27k|o
+Gošivs|mh||||||1v1|1fz|o
+LLKC Hostel|ah|||Rīgas iela 34|LV-3018||1g9|29e|o
+Hôtel (nom non renseigné)|h|||Stadiona iela 5|LV-3018||1h1|28d|mo
+@lv_tukums|56.8|22.9|lv|Tukums
+Jaunmoku pils|h|3|||LV-3139||1eg|16u|o
+Sveikuļi|mo||||LV-3139||1i3|1ts|o
+Tukums|h|||Pils iela 9|LV-3101||19v|1zw|o
+Motel (nom non renseigné)|mo||||LV-3139||1i3|1ts|mo
+@lv_mazmezotne|56.3|23.7|lv|Mazmežotne
+Mazmežotnes muiža|h||||LV-3921||10g|2ot|o
+Hôtel (nom non renseigné)|h||||LV-3921||10h|2oo|mo
+Hôtel (nom non renseigné)|h||||||110|2of|mo
+Maison d'hôtes (nom non renseigné)|mh||||LV-3037||1li|17h|mo
+@lv_skrunda|56.5|21.8|lv|Skrunda
+Jumis|mo|||Raiņa iela 10A|LV-3326||1c8|1oa|o
+Ventas|mh||||LV-3326||1fp|1qw|o
+Viesu nams Gāznieki|mh||||||wy|1fe|o
+Hôtel (nom non renseigné)|h|||Pils iela 2|LV-3326||1bf|1q3|mo
+@lv_vestiena|56.7|25.7|lv|Vestiena
+Hotel Cafe Gaizinstars|h||||LV-4853||1bh|277|o
+Kučuru dzirnavas|mh||||||1qb|2fs|o
+Vestienas pamatskolas kopmītnes|ah||||LV-4855||1a2|1bf|o
+Motel (nom non renseigné)|mo||||LV-4853||1ct|210|mo
+@lv_salacgriva|57.5|24.2|lv|Salacgrīva
+Kapteiņu osta|mh|||Pērnavas iela 53|LV-4033||27z|15a|o
+Kapteiņu osta|h|||Pērnavas iela 49A|LV-4033||27m|15z|o
+Rakari|mo||||LV-4033||1fw|1ai|o
+Motel (nom non renseigné)|mo|||Pērnavas iela 58|LV-4033||28k|172|mo
+@lv_lilaste|57.0|24.2|lv|Lilaste
+AK Lilaste|h||||LV-2160||1gd|17b|o
+Medzābaki|h||||LV-2163||1f6|14j|o
+Chalet (nom non renseigné)|ch||||LV-2160||1gd|17i|mo
+Motel (nom non renseigné)|mo||||||1f4|14a|mo
+@lv_spogi|55.9|26.6|lv|Špoģi
+Priedes|mh|||Skolas iela 13B|LV-5481||1c0|12z|o
+Hôtel (nom non renseigné)|h||||LV-5481||15h|zk|mo
+Motel (nom non renseigné)|mo|||Šosejas iela 18|LV-5481||1al|10e|mo
+Virogna|ch||||||1ip|17i|mo
+@lv_kekava|56.6|24.0|lv|Ķekava
+Koceri|mh||||||1hu|28o|o
+Līgas|mh|||Vanadziņu iela 16|LV-2123||1nb|1o1|o
+Park Hotel Ķekava|h|||Pliederu iela 2|LV-2123||1rb|1rl|o
+Maison d'hôtes (nom non renseigné)|mh||||||1ra|1dd|mo
+@lv_saldus|56.5|22.2|lv|Saldus
+Kalnsētas|h|||Kalnsētas iela 20|LV-3801||1aj|2fb|o
+Pavasari|mh||||LV-3333||2rl|13p|o
+Stikla pērlītes|h|||Rīgas iela 10A|LV-3801||19o|29v|o
+Hôtel (nom non renseigné)|h|||Lielā iela 10|LV-3801||199|292|mo
+@lv_amatciems|57.0|25.1|lv|Amatciems
+Jonathan Spa Estate|h||||LV-4101||1qm|1kj|o
+Kārkliņi|mh||||LV-4136||1ou|1zx|o
+Murmuļmuiža|mh||||||1gl|1yg|o
+Maison d'hôtes (nom non renseigné)|mh||||LV-4101||1zr|1ab|mo
+@lv_koknese|56.4|25.3|lv|Koknese
+Astarte|mo|||1905. gada iela 14A|LV-5113||1w8|11r|o
+Appartement touristique (nom non renseigné)|ap||||||1v9|tt|mo
+Maison d'hôtes (nom non renseigné)|mh||||LV-5129||1iu|1ix|mo
+Rancho Randevu|ch||||LV-5113||1ve|tj|mo
+@lv_vilgale|56.7|21.5|lv|Vilgāle
+Dzintara pirts|mh||||LV-3332||1eb|2g9|o
+Maras muiža|h||||LV-3329||18q|1dn|o
+Fox House|ch||||||1ki|38l|mo
+Maison d'hôtes (nom non renseigné)|mh||||LV-3328||1el|3dm|mo
+@lv_bernati|56.2|20.8|lv|Bernāti
+Atmatas|mh||||LV-3473||1fs|1g3|o
+Chill Inn|h||||LV-3473||1fk|1gf|o
+Draudzība|mh||||LV-3473||1by|1dn|o
+Sīpoli|mh||||LV-3473||1fj|1ia|o
+@lv_turkalne|56.7|24.5|lv|Turkalne
+Atpūtas komplekss "Turbas"|mh||||LV-5015||18i|1mo|o
+Skaistkrasti|mh||||LV-5015||1bd|wy|o
+Toma pirts|mh||||LV-5015||1bk|156|o
+Četri vēji|h||||LV-5015||18f|1mz|o
+@lv_koceni|57.3|25.1|lv|Kocēni
+Atpūtas un sporta komplekss "Vakarvēji"|mh||||LV-4220||1nu|18w|o
+Bestes apartamenti|h|||Bērzu iela 5|LV-4220||1nq|1va|o
+Ezergribieši|mh||||LV-4228||120|1d2|o
+Pilskalni|mh||||LV-4227||18s|1az|o
+@lv_rutki|56.6|24.5|lv|Rutki
+Dore|mh||||||vv|2i8|o
+Oškrogs|mo||||LV-5020||145|1fq|o
+Puķkalniņi|mh||||LV-5020||y8|1ob|o
+Rēzijas|mh||||LV-5020||xa|1qn|o
+@lv_jurmalciems|56.1|20.8|lv|Jūrmalciems
+Gaišie|mh||||LV-3473||1ir|1ih|o
+Liedaga Joma|mh||||LV-3473||1hp|1gy|o
+Lāču namiņš|mh||||LV-3473||1hm|1gy|o
+Piejūras dzirnavas|mh||||LV-3473||1j7|1hm|o
+@lv_aglona|56.0|26.8|lv|Aglona
+Malvīnes|mh||||||xs|1i3|o
+Upenīte|mh||||LV-5304||wg|1h9|o
+Viesu Māja "Pie Vijas"|mh|||Daugavpils iela 7|LV-5304||111|1k1|o
+Ēdene|mh||||||1pt|wu|o
+@lv_bauska|56.2|24.0|lv|Bauska
+Rixwell Bauska Hotel|h|3|78|Slimnīcas iela 7|LV-3901||1ls|1ie|o
+Kungu ligzda|h|||Rīgas iela 41|LV-3901||1mq|1gi|o
+Viesu nams Bērzkalni|h|||Bērzkalnu iela 38|LV-3901||1iw|1ho|o
+@lv_ziemupe|56.6|20.9|lv|Ziemupe
+Ziemupes muiža|h||13||LV-3463||15h|1cz|o
+Stella|mh||||||131|19z|o
+Stellas|mh||||||13d|1a6|o
+@lv_svente|55.8|26.0|lv|Svente
+Sventes muiža|h|1|12|Alejas iela 7|LV-5473||sp|2wk|o
+Rudzupuķes|mh||||LV-5473||sj|2yw|o
+Maison d'hôtes (nom non renseigné)|mh||||LV-5474||yl|12h|mo
+@lv_perkone|56.3|20.8|lv|Pērkone
+Hôtel (nom non renseigné)|h||6||LV-3473||11b|1kw|mo
+Chalet (nom non renseigné)|ch||||||118|1kn|mo
+Hôtel (nom non renseigné)|h||||LV-3473||yk|1j7|mo
+@lv_mersrags|57.2|23.0|lv|Mērsrags
+Sauleskrasti|mh|||Kanāla iela 29|LV-3284||yw|rx|o
+Cerību Liedags|ap||2||LV-3284||17u|sh|mo
+Hôtel (nom non renseigné)|h|||Ozolu iela 10|LV-3284||12t|wt|mo
+@lv_ranka|57.1|26.0|lv|Ranka
+Saliņmuižas namiņš|mh||2||LV-4416||13q|1v3|o
+Mežvidi|mh||||LV-4412||18j|329|o
+Hôtel (nom non renseigné)|h||||LV-4416||tr|1g4|mo
+@lv_lapmezciems|56.9|23.4|lv|Lapmežciems
+Serenity Coast|mh||1||LV-3118||w1|st|o
+Pie Putniem|mh|||Niedru iela 12|LV-3118||vq|s2|o
+Searooms|mh||||LV-3118||u4|vc|o
+@lv_valdemarpils|57.2|22.3|lv|Valdemārpils
+Vidi|mh|||Dižliepas iela 15|LV-3260||1ds|2am|o
+Maison d'hôtes (nom non renseigné)|mh||||LV-3261||1b7|1s6|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1k0|15o|mo
+@lv_biksti|56.5|22.6|lv|Biksti
+Smukas|mh||||LV-3871||1ro|1j3|o
+Viesu māja "Dzirnaviņas"|mo||||LV-3713||19p|2uy|o
+Hôtel (nom non renseigné)|h||||LV-3713||19i|2u4|mo
+@lv_ergli|56.7|25.5|lv|Ērgļi
+Atpūtas Vieta Upes Sausītes|mh||||LV-4841||zz|10q|o
+Hotel Ērgļi|h|||Rīgas iela 31|LV-4840||1jq|zf|o
+Hôtel (nom non renseigné)|h|||Rīgas iela 23|LV-4840||1ja|zt|mo
+@lv_skultesmuiza|57.2|24.3|lv|Skultes muiža
+Kundziņu Salas|mh||||LV-4013||xo|27o|o
+Viesu nams 'Skultes Muiža'|mh||||LV-4025||1by|1ij|o
+Hôtel (nom non renseigné)|h||||LV-4013||1e0|2za|mo
+@lv_straupe|57.2|24.8|lv|Straupe
+Vējiņi|mh||||LV-4152||12t|tc|o
+Maison d'hôtes (nom non renseigné)|mh|||Bērzu iela 2|LV-4152||17p|16i|mo
+Upeslejas|ap||||LV-4152||19h|18j|mo
+@lv_priedkalne|56.9|24.1|lv|Priedkalne
+Pie Gunāra|mh||||||xd|187|o
+Chalet (nom non renseigné)|ch||||||wk|1er|mo
+Maison d'hôtes (nom non renseigné)|mh|||Liedaga iela 24|LV-1024||vt|1ch|mo
+@lv_grenctale|56.2|24.1|lv|Grenctāle
+Chalet (nom non renseigné)|ch||||||up|1cy|mo
+Hôtel (nom non renseigné)|h||||LV-3907||v1|1vr|mo
+Krāces|ch||||||vk|1cn|mo
+@lv_skriveri|56.5|25.0|lv|Skrīveri
+Viesu nams "Zilais Zirgs"|mh||||LV-5125||y1|xc|o
+Chalet (nom non renseigné)|ch||||||1pr|1xz|mo
+Villa Lakstīgalas|ch|||Lakstīgalu iela 24|LV-5125||117|xb|mo
+@lv_aizpute|56.5|21.4|lv|Aizpute
+Hostelis R27|ah|||Robežu iela 27|LV-3456||1n5|1hz|o
+Mētras māja|mh|||Pasta iela 1A|LV-3456||1pi|1kb|o
+Maison d'hôtes (nom non renseigné)|mh||||||1j8|1vq|mo
+@lv_jaungulbene|56.9|26.4|lv|Jaungulbene
+Lukumitu Hata|mh||||LV-4420||1bo|1ia|o
+Ozoliņi|mh||||LV-4428||1z0|z6|o
+Auberge de jeunesse (nom non renseigné)|ah||||LV-4420||188|1hj|mo
+@lv_kolka|57.5|22.4|lv|Kolka
+Zītari|h||||LV-3275||1u7|1eh|o
+Chalet (nom non renseigné)|ch||||||164|1ej|mo
+Laimes mājas|ch||||LV-3275||1zt|1jl|mo
+@lv_nica|56.2|20.9|lv|Nīca
+Nīcava|h||||LV-3473||14k|19n|o
+Chalet (nom non renseigné)|ch||||||141|2ol|mo
+Chalet (nom non renseigné)|ch||||||142|2pb|mo
+@lv_valmiermuiza|57.4|25.2|lv|Valmiermuiža
+Avoti viesu nams|mh||||LV-4219||17q|1v9|o
+Krastmaļi|mh||||LV-4206||2dt|156|o
+Rīts|mo||||LV-4206||2cg|15x|o
+@lv_baldone|56.6|24.2|lv|Baldone
+Baldone|ah|||Iecavas iela 6|LV-2125||137|1gn|o
+Baldones draugu pirts|mh|||Ķeguma prospekts 28|LV-2125||13c|1q1|o
+Mežkalni|mh||||||1dk|1ki|o
+@lv_balvi|57.0|27.1|lv|Balvi
+Dvīņumājas|mh||||||153|1q8|o
+Hotel Balvi|h|||Tautas iela 14|LV-4501||zz|18s|o
+Pirtsmjāja diviem "Līčezeri"|mh||||||135|1lp|o
+@lv_iecava|56.4|24.0|lv|Iecava
+Dārta|mh|||Grāfa laukums 4|LV-3913||1hh|1l8|o
+Iecupes|mh||||LV-3913||1pm|1gc|o
+Kloniņš|mh|||Robežu iela 40|LV-3913||1hd|1oh|o
+@lv_lesinski|56.1|27.4|lv|Lesinski
+Ezera māja|ch||||||1jd|si|mo
+Priežu māja|ch||||LV-4622||1j9|t0|mo
+Sapņu māja|ch||||||1ja|sl|mo
+@lv_priekuli|57.1|25.2|lv|Priekuļi
+Kalauzu dzirnavas|mh||||LV-4136||1b3|1bb|o
+Kunči|mh||||LV-4126||1mi|1oh|o
+Tigra|h|||Veidenbauma iela 2|LV-4126||1mz|18b|o
+@lv_ragaciems|56.9|23.3|lv|Ragaciems
+Kanski|mo|||Kuģukalna iela 1|LV-3118||ww|1j3|o
+Krēsliņi|mh||||LV-3118||y7|1hq|o
+Smaidas|mh||||LV-3118||y5|1gz|o
+@lv_vainode|56.3|21.6|lv|Vaiņode
+Kurzemes pērle|mh||||LV-3443||1zt|yv|o
+Pastaiga mākoņos|mh||||LV-3434||1v0|17r|o
+Rezidence|h|||Ķiršu iela 2A|LV-3435||wp|1wo|o
+@lv_adazi|56.9|24.2|lv|Ādaži
+Muižas kopmītnes|ah|||Muižas iela 5|LV-2164||1ij|w7|o
+Port Hotel|h||||||190|yi|o
+Čill Easy|h|||Attekas iela 17|LV-2164||1cc|10d|o
+@lv_pale|57.5|24.3|lv|Pāle
+Province|mo||||LV-4052||1km|2sw|o
+Smēdes|mh||||LV-4052||1ak|2uc|o
+Svētupes|mh||||LV-4054||1oj|1gy|o
+@lv_smiltene|57.3|25.7|lv|Smiltene
+Katabakas|h||10|Rīgas iela 7|LV-4729||xb|1h1|o
+Brūzis|h|||Brūža iela 2|LV-4729||zi|1ny|o
+@lv_jelgavkrasti|57.3|24.3|lv|Jelgavkrasti
+Meke|h||8||LV-4023||13h|zg|o
+Pernigele|h||||LV-4023||1bq|12v|o
+@lv_bigaunciems|56.8|23.4|lv|Bigauņciems
+Vallery|mh||8||LV-3118||1fv|10y|o
+Jūras mols|mh||||LV-3118||1gn|z4|o
+@lv_liepupe|57.3|24.3|lv|Liepupe
+Piejūras Kino ciems|mh||5||LV-4023||18u|1cd|o
+Liepupes muiža|h|||Muižas iela 11|LV-4023||19a|1bp|o
+@lv_ladiskina|56.0|27.2|lv|Ladiškina
+Ezersētas|mh||3||LV-5687||17v|sr|o
+Ezersētas|mh||3||LV-5687||17i|tm|o
+@lv_lielvirbi|56.9|22.1|lv|Lielvirbi
+Lielvirbu muiža|h||||LV-3294||1fq|3np|o
+Maison d'hôtes (nom non renseigné)|mh||||LV-3319||1wv|t2|mo
+@lv_rumbula|56.7|24.1|lv|Rumbula
+Kolotilovka|mh||||LV-2119||1k5|1gk|o
+Hôtel (nom non renseigné)|h|||Latgales iela 509|LV-2121||1bi|1cp|mo
+@lv_pirmiezukuliski|55.8|27.2|lv|Pirmie Zukuliški
+Chalet (nom non renseigné)|ch||||LV-5671||1d1|1a2|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1co|10d|mo
+@lv_kosrags|57.5|22.2|lv|Košrags
+Pītagi|mh||||LV-3275||1ia|190|o
+Auberge de jeunesse (nom non renseigné)|ah||||||112|16b|mo
+@lv_priedites|56.2|23.9|lv|Priedītes
+Straumēni|mh||||LV-3901||1oi|1fz|o
+Auberge de jeunesse (nom non renseigné)|ah||||||16g|1hj|mo
+@lv_skalupes|57.1|24.9|lv|Skaļupes
+Rehabilitācijas centrs Līgatne|h||||LV-4108||17c|1ao|o
+Maison d'hôtes (nom non renseigné)|mh||||||1g9|14d|mo
+@lv_vecstameriena|57.1|26.7|lv|Vecstāmeriena
+Sonāte|h||||LV-4406||vt|1j8|o
+Maison d'hôtes (nom non renseigné)|mh||||||1pi|1ph|mo
+@lv_balozi|56.7|24.0|lv|Baloži
+100% atpūta|h|||Lakstīgalu iela 3|LV-2128||1ea|17y|o
+365 Brīvdienas|h|||Lakstīgalu iela 11A|LV-2128||1dv|173|o
+@lv_kaltene|57.3|22.7|lv|Kaltene
+Akmens Stāsti|h||||LV-3264||18o|1d5|o
+Rederi|h||||LV-3264||1c9|1ag|o
+@lv_marupe|56.7|23.9|lv|Mārupe
+Alberta muiža|mh||||||1ds|12l|o
+Villa Riga|h|||Neļķu iela 14|LV-2167||1ig|12w|o
+@lv_lieliezimaizi|55.9|27.1|lv|Lielie Zīmaiži
+Annas salas brīvdienu namiņš|ch||||||yu|us|mo
+Artūra salas brīvdienu namiņš|ch||||LV-5656||yg|v2|mo
+@lv_pilsrundale|56.3|23.9|lv|Pilsrundāle
+Baltā māja|mh||||LV-3921||w8|108|o
+Hotel Rundāle|h||||LV-3921||wn|zu|o
+@lv_lone|56.1|25.3|lv|Lone
+Bincāni|h||||LV-5224||1bc|yg|o
+Krogs pie Viktora|mh||||LV-5224||1d8|sx|o
+@lv_sunisi|56.8|24.2|lv|Sunīši
+Briezes|mo||||LV-2137||1c4|13h|o
+Laguna House|h||||||1b2|19x|o
+@lv_kurcums|55.6|26.2|lv|Kurcums
+Briģenes maja|mh||||||13l|2o7|o
+viesu nams "Kurcums"|mh||||LV-5460||110|1c9|o
+@lv_sabile|56.9|22.1|lv|Sabile
+Brīvdienu māja “Abavas”|mh||||LV-3319||1b6|1ch|o
+Viesu nams Rambules|mh|||Raiņa iela 1|LV-3294||13y|3lr|o
+@lv_packulesciems|57.2|21.5|lv|Packules ciems
+Doki|mh||||LV-3621||17e|xl|o
+Podnieki|mh||||LV-3621||19w|xu|o
+@lv_jumurda|56.8|25.5|lv|Jumurda
+Dzirnavas|h||||LV-4144||1n0|16e|o
+Jumurdas muiža|mh||||LV-4844||14l|1uz|o
+@lv_ratnieki|57.0|24.8|lv|Ratnieki
+Ezernieki|mh||||LV-4108||1j9|1lx|o
+Ratnieki|h||||LV-4108||1po|18t|o
+@lv_kadaga|56.9|24.2|lv|Kadaga
+Gauja.club|mh|||Austrumu iela 61|LV-2103||1ji|12j|o
+Viesu nams "Abzaļi"|mh|||Austrumu iela 15|LV-2103||1hg|12i|o
+@lv_dukuri|57.2|25.1|lv|Dukuri
+Laso|h|||Ķingu iela 35|LV-4126||z6|1el|o
+Pie Pētera|mh||||LV-4126||yh|1eu|o
+@lv_varzas|57.2|24.3|lv|Vārzas
+Lauču akmens|mh||||LV-4025||1ah|sj|o
+Vidlauči|mh||||LV-4025||1a7|sj|o
+@lv_ilkene|56.9|24.3|lv|Iļķene
+Leiputrija|mh||||LV-2103||1gi|14c|o
+Leiputrija|ch||||LV-2103||1fv|13j|mo
+@lv_zakumuiza|56.8|24.4|lv|Zaķumuiža
+Lejupes|mh||||||1s8|26u|o
+Sauleskalns|mh||||LV-2133||1al|vg|o
+@lv_mazsalaca|57.6|24.9|lv|Mazsalaca
+Miks|h|||Pērnavas iela 5|LV-4215||20l|16x|o
+Saulites|ch||||||131|297|mo
+@lv_ainazi|57.7|24.2|lv|Ainaži
+Priedes Māja|h|||Valdemāra iela 51|LV-4035||19n|186|o
+Pļavas|mo|||Valdemāra iela 121|LV-4035||13o|15o|o
+@lv_rubeni|55.8|25.8|lv|Rubeņi
+Priednieki|mh||||LV-5229||2m6|1fk|o
+viesu nams "Šalkones"|mh||||LV-5444||1jd|15z|o
+@lv_aizkraukle|56.5|25.1|lv|Aizkraukle
+Pērse|h|||Lāčplēša iela 6|LV-5101||rx|16z|o
+Vilar Hotel|h|||Gaismas iela 20B|LV-5101||tu|18q|o
+@lv_tuski|56.5|23.4|lv|Tušķi
+Rančo Ziedonis|mh||||LV-3003||14b|22w|o
+Zaļie Atvari|mh||||LV-3003||1be|1jj|o
+@lv_roja|57.3|22.6|lv|Roja
+Roja|h|||Jūras iela 6|LV-3264||1lr|1j9|o
+Vecmuižas|mh|||Ķirķraga iela 55|LV-3264||1f2|1yb|o
+@lv_ceraukste|56.2|24.1|lv|Ceraukste
+Rožmalas|h|||Nameju iela 2|LV-3908||18e|1fa|o
+Viesu nams Brieži|mh||||LV-3932||1rj|24z|o
+@lv_ramava|56.7|24.0|lv|Rāmava
+Rāmavas Depkina muiža|h|||Rāmavas iela 9|LV-2111||1gi|17v|o
+Xcelsus|mh|||Dūņu iela 1|LV-2111||1fo|181|o
+@lv_jaunsils|56.6|24.0|lv|Jaunsils
+Urala|mh||||LV-2123||1fg|1hn|o
+Vilciņi|mh||||LV-2123||1ir|1b2|o
+@lv_edole|56.9|21.5|lv|Ēdole
+Ventaskrasti|mh||||LV-3624||271|19l|o
+Ēdoles pils|h||||LV-3310||wo|1is|o
+@lv_ligatne|57.1|24.9|lv|Līgatne
+Zaļais lācis|mh|||Gaujas iela 22|LV-4110||14f|14j|o
+Zeit|h|||Gaujas iela 4|LV-4110||11t|12g|o
+@lv_dobele|56.5|23.1|lv|Dobele
+Viesnīca Dobele|h||29|Uzvaras iela 2|LV-3701||ym|1e6|o
+@lv_strenci|57.5|25.5|lv|Strenči
+Strenču viesu nams|mh||9|Rīgas iela 28A|LV-4730||zc|1cf|o
+@lv_ogre|56.7|24.4|lv|Ogre
+Grīva|mo||8|Rīgas iela 8|LV-5001||vd|1iy|o
+@lv_ozolpils|56.8|23.1|lv|Ozolpils
+Sanders|mo||7||LV-3133||xg|191|o
+@lv_durbe|56.4|21.2|lv|Durbe
+Vīna darītava|mh||1|Aizputes iela 2|LV-3440||1gk|1bc|o
+@lv_klapkalnciems|56.9|23.2|lv|Klapkalnciems
+Auberge de jeunesse (nom non renseigné)|ah||||LV-3113||13g|1ad|mo
+@lv_peterupe|57.1|24.3|lv|Pēterupe
+Hôtel (nom non renseigné)|h|||Gāršmalu ceļš 7|LV-2160||18i|12r|mo
+@lv_birini|57.1|24.5|lv|Bīriņi
+Hôtel (nom non renseigné)|h||||LV-4013||13z|18b|mo
+@lv_aleksandrova|55.6|27.3|lv|Aleksandrova
+Hôtel (nom non renseigné)|h||||LV-5662||1jc|11s|mo
+@lv_jaunpils|56.6|22.9|lv|Jaunpils
+Hôtel (nom non renseigné)|h||||LV-3145||108|xs|mo
+@lv_vaivadi|56.6|23.9|lv|Vaivadi
+Maison d'hôtes (nom non renseigné)|mh||||LV-2127||wo|1c7|mo
+@lv_rucava|56.0|21.0|lv|Rucava
+Auberge de jeunesse (nom non renseigné)|ah||||LV-3477||17o|17b|mo
+@lv_sturisi|57.1|27.6|lv|Stūrīši
+Maison d'hôtes (nom non renseigné)|mh||||LV-4584||107|so|mo
+@lv_saraiki|56.5|20.9|lv|Saraiķi
+Appartement touristique (nom non renseigné)|ap||||||1j2|193|mo
+@lv_olaine|56.6|23.8|lv|Olaine
+Andromeda|h|||Zeiferta iela 12|LV-2114||1gm|12h|o
+@lv_baltezers|56.9|24.2|lv|Baltezers
+Baltvilla|h|||Senču prospekts 45|LV-2164||xr|vk|o
+@lv_labrags|56.8|21.2|lv|Labrags
+Birztalas|h||||LV-3626||1dd|191|o
+@lv_mazpiltene|57.4|22.2|lv|Mazpiltene
+Dundaga Axe & Archery guesthouse|mh||||LV-3270||w6|1a0|o
+@lv_divezeri|57.0|24.2|lv|Divezeri
+Gungas|mh||||LV-2164||10x|156|o
+@lv_mezares|56.8|23.8|lv|Mežāres
+Ide|mh|||Strupu iela 20|LV-2101||1fv|1im|o
+@lv_brivkalni|56.8|23.8|lv|Brīvkalni
+Irbēni|h|||Irbēnu iela 8|LV-2107||y3|tc|o
+@lv_berze|56.5|23.3|lv|Bērze
+Kultūras un atpūtas centrs "Bērzmuiža"|ah||||LV-3732||1fu|12d|o
+@lv_cirpstene|57.2|21.4|lv|Cirpstene
+Kāpsargi|mh||||LV-3623||18a|11b|o
+@lv_bondari|56.3|27.2|lv|Bondari
+Lauku mājas Bondari|mh||||LV-4617||12m|18r|o
+@lv_rujiena|57.7|25.2|lv|Rūjiena
+Lauvas Līcis|h|||Rīgas iela 60|LV-4240||1fv|195|o
+@lv_ledmane|56.6|24.8|lv|Lēdmane
+Lobes krogs|mh||||LV-5011||1as|1ci|o
+@lv_jaunvilani|56.4|26.8|lv|Jaunviļāni
+Lāču leja|h||||LV-4650||1al|zo|o
+@lv_berkava|56.7|24.4|lv|Berkava
+Līcīši|mh||||LV-5020||ta|119|o
+@lv_daugmale|56.7|24.3|lv|Daugmale
+Malderi|mh||||LV-2124||10k|w2|o
+@lv_nirza|56.3|27.8|lv|Nirza
+Meldri|mh|||Nirzas iela 15|LV-5729||s6|z7|o
+@lv_salenieki|56.0|26.8|lv|Salenieki
+Mežnieku Mājas|mh||||LV-5304||t3|1ab|o
+@lv_aloja|57.6|24.7|lv|Aloja
+Mieriņš|h|||Kalēju iela 7|LV-4064||1a3|1dl|o
+@lv_gaujasreveli|57.1|26.0|lv|Gaujasrēveļi
+Mīlmaņi viesu nams|h||||LV-4416||x8|115|o
+@lv_krogsils|56.7|24.0|lv|Krogsils
+Oāze|mh||||LV-2111||19o|1d3|o
+@lv_malta|56.4|26.8|lv|Malta
+Pie Kaupra|mo||||LV-4650||1ap|yo|o
+@lv_silovi|55.7|27.2|lv|Silovi
+Piekalne|mo||||LV-5660||1gd|15g|o
+@lv_zilupe|56.2|28.0|lv|Zilupe
+Rēzeknes tehnikuma mācību vietas Zilupē dienesta viesnīca|ah|||Kalna iela 3|LV-5751||1gw|12m|o
+@lv_ikskile|56.7|24.3|lv|Ikšķile
+Spadrops|h|||Rīgas iela 18A|LV-5052||y5|1jb|o
+@lv_suntazi|56.8|24.8|lv|Suntaži
+Stacija Suntaži|h||||LV-5060||up|14g|o
+@lv_luznava|56.2|27.1|lv|Lūznava
+Svilpaunieki|h|||Pils iela 7|LV-4627||17g|19g|o
+@lv_grobina|56.4|21.0|lv|Grobiņa
+Uaneta|mh|||Kalēju iela 53|LV-3430||12z|1cb|o
+@lv_ane|56.5|23.7|lv|Āne
+Viesnīca Jagermuiža|h||||LV-3043||13b|wr|o
+@lv_vilusi|55.8|26.6|lv|Viļuši
+Viesu nams pie draugien|mh||||LV-5462||108|th|o
+@lv_apsuciems|56.9|23.2|lv|Apšuciems
+Villa Anna|h||||LV-3113||18s|v2|o
+@lv_ostrova|55.9|26.7|lv|Ostrova
+Višķezers|mh||||LV-5481||19l|13l|o
+@lv_zasa|56.1|25.8|lv|Zasa
+Zasas dzirnavas|h|||Zaļā iela 12|LV-5239||1ic|1dt|o
+@lv_zidi|56.2|27.3|lv|Zīdi
+Zīdu kolns|mh||||LV-4617||19m|w3|o

@@ -1,0 +1,6 @@
+@lv_dundaga|57.4|22.2|lv|Dundaga
+Dundagas pils|ah|||Pils iela 14|LV-3270||uo|17b|o
+Jūras sapņi|mh|||Vīdales iela 2|LV-3270||vk|16e|o
+Pūpoli|mh||||LV-3270||wg|185|o
+Vecskrīveri|mh|||Vīdales iela 4|LV-3270||vs|16t|o
+Apartamenti Dundaga XXL|ap|||Saules iela 5|LV-3270||so|17h|mo

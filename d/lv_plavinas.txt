@@ -1,0 +1,6 @@
+@lv_plavinas|56.4|25.5|lv|Pļaviņas
+Mailes|mh||||LV-5109||2h8|26z|o
+Motelis Bu-Bu|mo||||LV-5120||1kr|1an|o
+Sprīdīši|mh||||LV-5232||1gd|189|o
+Meždārzi|ap||||LV-5204||179|1z9|mo
+Motel (nom non renseigné)|mo|||Daugavas iela 30|LV-5120||1o0|1ph|mo

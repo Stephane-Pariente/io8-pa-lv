@@ -1,0 +1,8 @@
+@lv_jelgava|56.4|23.6|lv|Jelgava
+Jelgava|h|3|30|Lielā iela 6|LV-3001||1yf|zu|o
+Ielejas|mh||||LV-3020||17h|156|o
+Līči|mh||||LV-3031||1un|1dd|o
+Rikap co-living|ah|||Sesavas iela 11|LV-3002||1wq|16u|o
+Riverside|mo|||Birzes iela 49|LV-3002||1vx|16p|o
+Senlīči|h||||LV-3031||1ud|1dm|o
+Zemgale|h|||Skautu iela 2|LV-3002||20g|13k|o

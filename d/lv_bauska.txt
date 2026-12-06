@@ -1,0 +1,4 @@
+@lv_bauska|56.2|24.0|lv|Bauska
+Rixwell Bauska Hotel|h|3|78|Slimnīcas iela 7|LV-3901||1ls|1ie|o
+Kungu ligzda|h|||Rīgas iela 41|LV-3901||1mq|1gi|o
+Viesu nams Bērzkalni|h|||Bērzkalnu iela 38|LV-3901||1iw|1ho|o

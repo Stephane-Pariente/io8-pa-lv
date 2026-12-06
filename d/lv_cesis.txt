@@ -1,0 +1,21 @@
+@lv_cesis|57.1|25.0|lv|Cēsis
+Hotel Cēsis|h||39|Vienības laukums 1|LV-4101||1nh|249|o
+Villa "Santa"|h||30||||1mq|1s0|o
+Villa "Carola"|h||13|Gaujas iela 88|LV-4101||1mh|1ro|o
+Katrīna|h|3|9|Mazā Katrīnas iela 8|LV-4101||1ms|22i|o
+Villa "Ieva"|h||7||||1mn|1ru|o
+ArkHouse|mh|||Ata Kronvalda iela 43A|LV-4101||1km|27o|o
+Atpūta|h|||Cīrulīšu iela 49|LV-4101||1kk|1v7|o
+Estere|mh|||Gaujas iela 50|LV-4101||1lq|1y4|o
+Glūdas grava|mh|||Glūdas iela 6A|LV-4101||1n8|20f|o
+Laba oma|mh|||Meža iela 2|LV-4101||1j4|27c|o
+Oh Deer|mh||||LV-4136||1fu|2gy|o
+Pie Igauņa|mh||||||1pl|2af|o
+Province|h|||Niniera iela 6|LV-4101||1o1|24e|o
+Saule, jūra un kaķi|mh|||Oktobra iela 4|LV-4101||1ot|22b|o
+Ceturtā stāva apartamenti|ap||3|Vāveres iela 9|LV-4101||1kk|25j|mo
+Ainas māja|ap|||Jāņa Poruka iela 31|LV-4101||1nh|2a6|mo
+Appartement touristique (nom non renseigné)|ap||||||1oj|1ws|mo
+Hôtel (nom non renseigné)|h||||LV-4136||1ij|2cp|mo
+Kempings "Ozolkalns"|ch||||||1hx|1nf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1cm|1i1|mo

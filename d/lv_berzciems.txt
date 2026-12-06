@@ -1,0 +1,6 @@
+@lv_berzciems|57.1|23.0|lv|Bērzciems
+Zušu sēta|mh||3||LV-3113||138|1cf|o
+Mazā kaija|h||2||LV-3113||144|1ck|o
+Tauriņkrasti|mh||||LV-3113||16v|1c2|o
+Vizbuļi|h||||||12b|1c8|o
+Zušu klēts|ap||4||LV-3113||139|1c7|mo

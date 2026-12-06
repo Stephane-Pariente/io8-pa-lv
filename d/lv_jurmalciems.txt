@@ -1,0 +1,5 @@
+@lv_jurmalciems|56.1|20.8|lv|Jūrmalciems
+Gaišie|mh||||LV-3473||1ir|1ih|o
+Liedaga Joma|mh||||LV-3473||1hp|1gy|o
+Lāču namiņš|mh||||LV-3473||1hm|1gy|o
+Piejūras dzirnavas|mh||||LV-3473||1j7|1hm|o

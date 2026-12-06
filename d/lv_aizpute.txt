@@ -1,0 +1,4 @@
+@lv_aizpute|56.5|21.4|lv|Aizpute
+Hostelis R27|ah|||Robežu iela 27|LV-3456||1n5|1hz|o
+Mētras māja|mh|||Pasta iela 1A|LV-3456||1pi|1kb|o
+Maison d'hôtes (nom non renseigné)|mh||||||1j8|1vq|mo

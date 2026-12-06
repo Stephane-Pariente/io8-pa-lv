@@ -1,0 +1,5 @@
+@lv_lidostariga|56.8|23.8|lv|Lidosta "Rīga"
+Hampton by Hilton Riga Airport|h|3|189||LV-2167||y4|1j4|o
+Airport Hotel Māra|h|3|||LV-2167||zd|1la|o
+Keppel Club|h||||LV-1053||xy|1dt|o
+Sky High Hotel|h|||Biroju iela 8|LV-1053||xh|1f5|o

@@ -1,0 +1,9 @@
+@lv_korneti|57.4|26.7|lv|Korneti
+Brīvdienu mājā “Saliņas”|mh||||LV-4335||1ba|2ns|o
+Dabas māja pie Eniķu ezera|mh||||||1ci|10i|o
+Dabas māja pie Ilgāja ezera|mh||||LV-4335||1h0|195|o
+Dabas māja pie Palpiera ezera|mh||||||1do|18t|o
+Dabas māja pie Vaidavas ezera|mh||||||173|360|o
+Ezerlīči|mh||||LV-4335||1gz|1yx|o
+Viesu nams "Kalnarušķi"|mh||||LV-4337||10r|wd|o
+Dabas māja pie Raipala ezera|ch||||||1fb|29q|mo

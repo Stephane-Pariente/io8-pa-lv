@@ -1,0 +1,9 @@
+@lv_aluksne|57.3|26.9|lv|Alūksne
+AAA apartamenti|ah|||Gulbenes iela 3A|LV-4301||vw|137|o
+Atpūtas centrs "Paideri"|h||||LV-4301||vn|1f4|o
+Bahnhofs hotel|h|||Jāņkalna iela 51|LV-4301||vo|14i|o
+Benevilla|h|||Brūža iela 8|LV-4301||yx|15q|o
+Ferdinands|h|||Merķeļa iela 16|LV-4301||us|158|o
+Ierullē|h|||Lielā Ezera iela 2B|LV-4301||yc|15j|o
+Vētraine|mh||||||16v|2r3|o
+Mr. Banga|ap||||LV-4301||za|15n|mo
